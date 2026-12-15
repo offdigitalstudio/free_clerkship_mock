@@ -1,0 +1,2702 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clerkship Champion — Mock Test Series-16 | WBPSC Clerkship Exam Part-I</title>
+  <style>
+    :root {
+      --navy: #0f2557;
+      --navy-dark: #09173a;
+      --green: #15803d;
+      --green-light: #dcfce7;
+      --green-border: #16a34a;
+      --red: #dc2626;
+      --red-light: #fee2e2;
+      --red-border: #ef4444;
+      --yellow: #facc15;
+      --yellow-deep: #eab308;
+      --yellow-light: #fef9c3;
+      --blue: #2563eb;
+      --blue-light: #dbeafe;
+      --sky: #0284c7;
+      --sky-light: #e0f2fe;
+      --orange: #ea580c;
+      --pink: #db2777;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --shadow: 0 8px 24px rgba(15, 37, 87, 0.08);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'SolaimanLipi', 'Kalpurush', 'Bangla Sangam MN', 'Vrinda', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 14px 36px;
+    }
+
+    /* Header Banner (Section 2) */
+    .brand-header {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 14px 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+      border: 1px solid #e2e8f0;
+    }
+
+    .title-green-box {
+      background: linear-gradient(135deg, #15803d, #16a34a);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: clamp(1.05rem, 3.6vw, 1.7rem);
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      box-shadow: 0 4px 12px rgba(21, 128, 61, 0.28);
+    }
+
+    .subtitle-color-box {
+      background: linear-gradient(135deg, #6d28d9, #2563eb);
+      color: #ffffff;
+      padding: 6px 16px;
+      border-radius: 8px;
+      font-size: clamp(0.84rem, 2.2vw, 1rem);
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.22);
+    }
+
+    .series-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .series-yellow-box {
+      background: linear-gradient(135deg, #fde047, #facc15);
+      color: #0f172a;
+      padding: 6px 16px;
+      border-radius: 8px;
+      font-size: clamp(0.88rem, 2.2vw, 1.02rem);
+      font-weight: 800;
+      border: 2px solid #eab308;
+      box-shadow: 0 3px 8px rgba(234, 179, 8, 0.25);
+    }
+
+    .powered-navy-box {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: clamp(0.76rem, 1.9vw, 0.88rem);
+      font-weight: 600;
+      box-shadow: 0 3px 8px rgba(15, 37, 87, 0.24);
+    }
+
+    /* Welcome Screen (Section 5) */
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid #e2e8f0;
+      margin-bottom: 16px;
+    }
+
+    .welcome-hero {
+      text-align: center;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      border-top: 5px solid var(--navy);
+    }
+
+    .welcome-greeting {
+      font-size: clamp(1.18rem, 3vw, 1.6rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .welcome-sub {
+      font-size: clamp(0.9rem, 2vw, 1rem);
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .session-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .session-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .session-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+    }
+
+    .session-card {
+      border: 2px solid var(--red-border);
+      background: #fff5f5;
+      border-radius: 12px;
+      padding: 12px 10px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 92px;
+      box-shadow: 0 2px 6px rgba(220, 38, 38, 0.08);
+    }
+
+    .session-card .label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #991b1b;
+      margin-bottom: 4px;
+    }
+
+    .session-card .val {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    /* Exam Pattern */
+    .pattern-box {
+      background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+      border: 2px solid #38bdf8;
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .pattern-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .pattern-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .pattern-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .pattern-card {
+      background: #ffffff;
+      border: 1.5px solid #7dd3fc;
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.08);
+    }
+
+    .pattern-card.total {
+      background: #0369a1;
+      color: #ffffff;
+      border-color: #075985;
+    }
+
+    .pattern-card .p-name {
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+
+    .pattern-card .p-meta {
+      font-size: 0.88rem;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    /* Instructions */
+    .instructions-box {
+      border: 2.5px solid var(--red);
+      background: #fffafa;
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+
+    .instructions-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .instructions-list li {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #1e293b;
+      padding-left: 24px;
+      position: relative;
+    }
+
+    .instructions-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: var(--red);
+      font-weight: 800;
+    }
+
+    .start-wrap {
+      text-align: center;
+      padding: 6px 0 4px;
+    }
+
+    .btn-start {
+      background: linear-gradient(135deg, #dc2626, #db2777);
+      color: #ffffff;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 34px;
+      font-size: 1.12rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(219, 39, 119, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+      min-height: 52px;
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .btn-start:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 12px 26px rgba(219, 39, 119, 0.42);
+    }
+
+    .btn-start:active {
+      transform: translateY(1px);
+    }
+
+    /* Sticky Exam Top Bar */
+    .exam-topbar {
+      position: sticky;
+      top: 6px;
+      z-index: 40;
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 20px rgba(15, 37, 87, 0.28);
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .q-counter-pill {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .subject-pill {
+      background: var(--yellow);
+      color: #0f172a;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.8rem;
+    }
+
+    .timer-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .timer-box.warn-15 {
+      background: #d97706;
+      border-color: #fde68a;
+    }
+
+    .timer-box.warn-5 {
+      background: #dc2626;
+      border-color: #fecaca;
+      animation: pulseWarn 1s infinite alternate;
+    }
+
+    @keyframes pulseWarn {
+      from { transform: scale(1); }
+      to { transform: scale(1.03); }
+    }
+
+    .timer-alert-banner {
+      display: none;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .timer-alert-banner.warn {
+      display: block;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1.5px solid #f59e0b;
+    }
+
+    .timer-alert-banner.critical {
+      display: block;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 2px solid #dc2626;
+    }
+
+    /* Exam Main Grid */
+    .exam-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .exam-layout {
+        grid-template-columns: minmax(0, 1fr) 330px;
+      }
+    }
+
+    .question-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid #e2e8f0;
+    }
+
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 14px;
+    }
+
+    .q-num-badge {
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 1rem;
+    }
+
+    .q-marks-badge {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+      background: #f1f5f9;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .q-text {
+      font-size: clamp(1rem, 2.2vw, 1.12rem);
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 16px;
+      line-height: 1.65;
+      word-break: break-word;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 13px 14px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #0f172a;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      min-height: 48px;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      background: #eff6ff;
+      border-color: var(--blue);
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    .option-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .option-btn.opt-correct {
+      background: var(--green-light);
+      border-color: var(--green-border);
+      color: #14532d;
+    }
+
+    .option-btn.opt-correct .option-key {
+      background: var(--green-border);
+      color: #ffffff;
+    }
+
+    .option-btn.opt-incorrect {
+      background: var(--red-light);
+      border-color: var(--red-border);
+      color: #7f1d1d;
+    }
+
+    .option-btn.opt-incorrect .option-key {
+      background: var(--red-border);
+      color: #ffffff;
+    }
+
+    .feedback-box {
+      margin-top: 14px;
+      border-radius: 12px;
+      padding: 13px 15px;
+      display: none;
+      animation: fadeSlide 0.2s ease;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .feedback-box.correct {
+      display: block;
+      background: var(--green-light);
+      border: 1.5px solid var(--green-border);
+      color: #14532d;
+    }
+
+    .feedback-box.incorrect {
+      display: block;
+      background: #fff5f5;
+      border: 1.5px solid var(--red-border);
+      color: #7f1d1d;
+    }
+
+    .feedback-title {
+      font-weight: 800;
+      font-size: 0.98rem;
+      margin-bottom: 4px;
+    }
+
+    .feedback-exp {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #fca5a5;
+      color: #1e293b;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    /* Question Navigation Buttons (Section 9) */
+    .nav-actions-wrap {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .prev-next-row {
+      display: flex;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .btn-prev {
+      flex: 1;
+      background: var(--blue);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      min-height: 48px;
+      transition: filter 0.15s ease;
+    }
+
+    .btn-prev:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-next {
+      flex: 1.55;
+      background: var(--yellow);
+      color: #0f172a;
+      border: 2px solid var(--yellow-deep);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-weight: 900;
+      font-size: 1rem;
+      cursor: pointer;
+      min-height: 52px;
+      box-shadow: 0 4px 10px rgba(234, 179, 8, 0.25);
+      transition: filter 0.15s ease;
+    }
+
+    .btn-prev:hover:not(:disabled),
+    .btn-next:hover:not(:disabled) {
+      filter: brightness(0.96);
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--red);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 13px 18px;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      min-height: 48px;
+      box-shadow: 0 4px 12px rgba(220, 38, 38, 0.28);
+    }
+
+    .btn-submit:hover {
+      background: #b91c1c;
+    }
+
+    /* Question Palette Panel (Section 7) */
+    .palette-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      border: 1px solid #e2e8f0;
+    }
+
+    .palette-toggle-btn {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      align-items: center;
+      background: #eff6ff;
+      border: 1.5px solid #bfdbfe;
+      color: var(--navy);
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+
+    @media (min-width: 960px) {
+      .palette-toggle-btn {
+        display: none;
+      }
+      .palette-body {
+        display: block !important;
+      }
+    }
+
+    .palette-body.collapsed {
+      display: none;
+    }
+
+    .progress-wrap {
+      margin-bottom: 10px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--blue), var(--green-border));
+      transition: width 0.25s ease;
+    }
+
+    .palette-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .p-stat {
+      padding: 6px 8px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .p-stat.ans { background: var(--blue-light); color: #1e40af; }
+    .p-stat.unans { background: #f1f5f9; color: #334155; }
+
+    .palette-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    .subject-tabs {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .sub-tab {
+      flex: 1;
+      min-width: 65px;
+      padding: 6px 4px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 7px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .sub-tab.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+      max-height: 310px;
+      overflow-y: auto;
+      padding: 2px;
+    }
+
+    @media (min-width: 480px) and (max-width: 959px) {
+      .palette-grid {
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+      }
+    }
+
+    .q-dot {
+      height: 36px;
+      border-radius: 8px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-weight: 800;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .q-dot.answered { background: var(--blue); color: #ffffff; border-color: #1d4ed8; }
+    .q-dot.correct { background: var(--green-border); color: #ffffff; border-color: var(--green); }
+    .q-dot.incorrect { background: var(--red); color: #ffffff; border-color: #b91c1c; }
+    .q-dot.current {
+      outline: 3px solid #f59e0b;
+      outline-offset: 1px;
+      transform: scale(1.04);
+    }
+
+    /* Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: 16px;
+      max-width: 440px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+      text-align: center;
+    }
+
+    .modal-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .modal-msg {
+      font-size: 0.95rem;
+      color: #334155;
+      margin-bottom: 18px;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .modal-btn {
+      flex: 1;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: none;
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 44px;
+    }
+
+    .modal-cancel { background: #e2e8f0; color: #0f172a; }
+    .modal-confirm { background: var(--red); color: #ffffff; }
+
+    /* Performance Dashboard (Sections 10 & 11) */
+    .perf-banner {
+      background: linear-gradient(135deg, #fde047, #f59e0b);
+      color: #0f172a;
+      border-radius: var(--radius);
+      padding: 16px;
+      text-align: center;
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      font-weight: 900;
+      border: 2px solid #d97706;
+      box-shadow: 0 6px 16px rgba(245, 158, 11, 0.28);
+      margin-bottom: 16px;
+    }
+
+    .yellow-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .yellow-stats-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    .yellow-stat-card {
+      background: #fefce8;
+      border: 2.5px solid var(--yellow-deep);
+      border-radius: 12px;
+      padding: 14px 10px;
+      text-align: center;
+      min-height: 98px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .yellow-stat-card .s-lbl {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #854d0e;
+      margin-bottom: 4px;
+    }
+
+    .yellow-stat-card .s-val {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #0f172a;
+    }
+
+    .deep-blue-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .deep-blue-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    .blue-stat-card {
+      background: #ffffff;
+      border: 2px solid var(--navy);
+      border-radius: 10px;
+      padding: 11px 10px;
+      text-align: center;
+    }
+
+    .blue-stat-card.green-card {
+      background: var(--green-light);
+      border-color: var(--green);
+      color: #14532d;
+    }
+
+    .blue-stat-card.red-card {
+      background: var(--red-light);
+      border-color: var(--red);
+      color: #7f1d1d;
+    }
+
+    .blue-stat-card.shadow-red-card {
+      background: #fff1f2;
+      border-color: #be123c;
+      color: #881337;
+      box-shadow: 0 4px 12px rgba(190, 18, 60, 0.16);
+    }
+
+    .blue-stat-card.final-prominent {
+      background: #eff6ff;
+      border: 2.5px solid var(--navy);
+    }
+
+    .blue-stat-card .b-lbl {
+      font-size: 0.77rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .blue-stat-card .b-val {
+      font-size: 1.15rem;
+      font-weight: 900;
+    }
+
+    .visual-perf-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 720px) {
+      .visual-perf-wrap {
+        grid-template-columns: 220px 1fr;
+      }
+    }
+
+    .donut-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .motivation-box {
+      background: #f8fafc;
+      border-left: 5px solid var(--navy);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-weight: 700;
+      color: #1e293b;
+      font-size: 0.98rem;
+    }
+
+    /* Certificate Section (Section 12) */
+    .cert-section {
+      background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+      border: 2px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .cert-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    @media (min-width: 680px) {
+      .cert-controls {
+        flex-direction: row;
+        align-items: flex-end;
+      }
+    }
+
+    .cert-input-group {
+      flex: 1;
+      width: 100%;
+    }
+
+    .cert-input-group label {
+      display: block;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .cert-input-group input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 2px solid #94a3b8;
+      border-radius: 10px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      min-height: 46px;
+    }
+
+    .cert-input-group input:focus {
+      outline: none;
+      border-color: var(--navy);
+    }
+
+    .btn-cert-download {
+      background: linear-gradient(135deg, #fde047, #eab308);
+      color: #0f2557;
+      border: 2.5px solid var(--navy);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-weight: 900;
+      font-size: 0.92rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(15, 37, 87, 0.2);
+      min-height: 54px;
+      max-width: 240px;
+      width: 100%;
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .btn-cert-download:hover {
+      filter: brightness(0.97);
+    }
+
+    .cert-msg {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .cert-msg.err { color: var(--red); }
+    .cert-msg.ok { color: var(--green); }
+
+    .cert-preview-wrap {
+      margin-top: 14px;
+      display: none;
+      text-align: center;
+    }
+
+    .cert-preview-wrap img {
+      max-width: 100%;
+      height: auto;
+      border: 2px solid var(--navy);
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Report & Review Buttons (Sections 13 & 14) */
+    .action-bar-results {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .btn-wrong-review {
+      background: var(--red);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      min-height: 48px;
+      flex: 1 1 220px;
+    }
+
+    .btn-unans-review {
+      background: #475569;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      min-height: 48px;
+      flex: 1 1 220px;
+    }
+
+    .btn-all-review {
+      background: var(--navy);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      min-height: 48px;
+      flex: 1 1 220px;
+    }
+
+    .btn-pdf-bw {
+      background: #0f172a;
+      color: #ffffff;
+      border: 2px solid #000000;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      min-height: 48px;
+      flex: 1 1 240px;
+    }
+
+    .review-panel {
+      display: none;
+      margin-bottom: 18px;
+    }
+
+    .review-panel.open {
+      display: block;
+    }
+
+    .review-item {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+
+    .review-item.r-wrong { border-left: 5px solid var(--red); }
+    .review-item.r-correct { border-left: 5px solid var(--green); }
+    .review-item.r-unans { border-left: 5px solid #64748b; }
+
+    .review-q {
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+
+    .review-meta {
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .review-exp {
+      font-size: 0.9rem;
+      background: #f8fafc;
+      padding: 10px 12px;
+      border-radius: 8px;
+      color: #1e293b;
+    }
+
+    /* Post-Exam Advertisement Section (Section 15) */
+    .promo-section {
+      display: none;
+      background: #ffffff;
+      border: 2px solid #cbd5e1;
+      border-radius: var(--radius);
+      padding: 20px 16px;
+      box-shadow: var(--shadow);
+      margin-top: 18px;
+    }
+
+    .promo-section.visible {
+      display: block;
+    }
+
+    .promo-heading {
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .promo-sub {
+      text-align: center;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .promo-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .promo-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      min-height: 46px;
+      flex: 1 1 210px;
+      max-width: 300px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-wa { background: #16a34a; color: #ffffff; }
+    .btn-tg { background: #fef08a; color: #0f172a; border: 1.5px solid #eab308; }
+    .btn-paid-grp { background: #2563eb; color: #ffffff; }
+    .btn-paid-notes { background: #ea580c; color: #ffffff; }
+
+    .groups-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+
+    @media (min-width: 640px) {
+      .groups-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .group-card {
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      text-align: center;
+      background: #f0f9ff;
+      border: 2px solid #38bdf8;
+      color: #0c4a6e;
+    }
+
+    .group-card.alt {
+      background: #fff5f5;
+      border-color: #f87171;
+      color: #7f1d1d;
+    }
+
+    .promo-footer {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .org-highlight {
+      background: #fde047;
+      color: #000000;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.94rem;
+    }
+
+    .monitored-box {
+      background: #ffffff;
+      color: var(--navy);
+      font-size: 0.84rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(15, 37, 87, 0.15);
+      border: 1px solid #cbd5e1;
+    }
+
+    .cta-color-box {
+      background: linear-gradient(135deg, #0f2557, #0284c7);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      width: 100%;
+    }
+
+    .hidden { display: none !important; }
+
+    /* Print Styles for Full Mock Test PDF (Section 14) */
+    #printReportRoot {
+      display: none;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #printReportRoot {
+        display: block !important;
+        font-size: 11pt;
+        line-height: 1.45;
+        color: #000000;
+      }
+      .print-header {
+        border-bottom: 2px solid #000000;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+        text-align: center;
+      }
+      .print-summary-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 14px;
+      }
+      .print-summary-table th, .print-summary-table td {
+        border: 1px solid #000000;
+        padding: 5px 8px;
+        text-align: left;
+        font-size: 10pt;
+      }
+      .print-q-block {
+        border-bottom: 1px solid #cccccc;
+        padding: 8px 0;
+        page-break-inside: avoid;
+      }
+    }
+
+    .ds-contact{font-weight:700;color:#0f2557;font-size:.95rem}
+    .name-card input{width:100%;padding:12px 14px;font-size:1.05rem;border:2px solid var(--border);border-radius:10px;margin-top:6px}
+    .name-card input:focus{outline:none;border-color:var(--blue)}
+    .name-err{color:var(--red);font-size:.85rem;min-height:1.2em;margin-top:4px;font-weight:600}
+    .option-btn.opt-sel{background:var(--blue-light);border-color:var(--blue)}
+    .option-btn.opt-sel .option-key{background:var(--blue);color:#fff}
+    .q-dot.sel{background:var(--blue);color:#fff;border-color:var(--blue)}
+    .coach-card{border-top:5px solid var(--green)}
+    .coach-card table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.88rem}
+    .coach-card th,.coach-card td{border:1px solid var(--border);padding:6px;text-align:center}
+    .coach-card th{background:var(--sky-light)}
+    .coach-card ul{padding-left:20px;margin-top:6px}
+    .coach-card li{margin-bottom:6px}
+    .resp-list{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+    .resp-row{display:flex;gap:10px;align-items:center;text-align:left;width:100%;padding:10px 12px;border-radius:10px;border:2px solid var(--border);background:#fff;font-size:.92rem;cursor:pointer}
+    .resp-row .rr-n{font-weight:800;min-width:30px}
+    .resp-row .rr-q{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .resp-row .rr-s{font-size:.75rem;font-weight:700;white-space:nowrap}
+    .rr-ok{border-color:var(--green-border);background:var(--green-light)}
+    .rr-bad{border-color:var(--red-border);background:var(--red-light)}
+    .rr-skip{background:#f8fafc}
+    .rd-exp{margin-top:12px;padding:12px;background:var(--yellow-light);border:1px solid var(--yellow-deep);border-radius:10px}
+    .resp-opt{cursor:default}
+    .opt-tag{margin-left:auto;font-size:.75rem;font-weight:700;font-style:normal;white-space:nowrap}
+    .ds-footer{text-align:center;margin:20px 0 6px;padding:16px;border-radius:14px;background:var(--navy);color:#fff}
+    .ds-footer b{display:block;font-size:1.5rem;letter-spacing:3px;color:var(--yellow)}
+    #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 16px;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99;max-width:90%;text-align:center}
+    #toast.show{opacity:1}
+    /* ===== Live window lobby: analog clock + schedule ===== */
+    .lobby { border-top: 5px solid var(--yellow-deep); text-align: center; padding: 18px 14px 20px; background: linear-gradient(180deg, #ffffff 0%, #f1f5ff 100%); }
+    .lobby-status { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 999px; font-weight: 800; font-size: 0.95rem; border: 2px solid transparent; }
+    .lobby-status .dot { width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+    .lobby-status.upcoming { background: var(--yellow-light); color: #854d0e; border-color: var(--yellow-deep); }
+    .lobby-status.live { background: var(--green-light); color: #166534; border-color: var(--green-border); }
+    .lobby-status.live .dot { animation: lobbyPulse 1.4s ease-in-out infinite; }
+    .lobby-status.closed { background: var(--red-light); color: #991b1b; border-color: var(--red-border); }
+    @keyframes lobbyPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @media (prefers-reduced-motion: reduce) { .lobby-status.live .dot { animation: none; } }
+    .clock-wrap { margin: 16px auto 8px; width: min(270px, 72vw); }
+    .clock-wrap svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 10px 16px rgba(15, 37, 87, 0.28)); }
+    .clock-now { font-weight: 800; color: var(--navy); font-size: 1.12rem; font-variant-numeric: tabular-nums; }
+    .clock-date { color: var(--muted); font-size: 0.86rem; margin-top: 2px; }
+    .cd-label { margin-top: 14px; font-weight: 800; color: var(--navy); font-size: 0.95rem; }
+    .cd-row { display: flex; justify-content: center; gap: 8px; margin-top: 6px; }
+    .cd-box { min-width: 70px; background: var(--navy); color: #ffffff; border-radius: 10px; padding: 8px 6px 6px; }
+    .cd-box b { display: block; font-size: 1.55rem; line-height: 1.1; color: var(--yellow); font-variant-numeric: tabular-nums; }
+    .cd-box span { font-size: 0.72rem; opacity: 0.85; }
+    .lobby-brand { margin-top: 16px; padding: 12px 10px; border-radius: 12px; background: var(--navy); color: #ffffff; }
+    .lobby-brand .l1 { font-weight: 700; font-size: 0.95rem; }
+    .lobby-brand .l1 b { color: var(--yellow); letter-spacing: 1px; }
+    .lobby-brand .l2 { margin-top: 8px; font-size: 0.92rem; line-height: 1.9; }
+    .lobby-brand a { display: inline-block; background: var(--yellow); color: var(--navy); padding: 1px 12px; border-radius: 999px; font-weight: 800; text-decoration: none; }
+    .lobby-sched { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; text-align: left; }
+    @media (max-width: 420px) { .lobby-sched { grid-template-columns: 1fr; } }
+    .sched-item { border-radius: 12px; padding: 10px 14px; border: 2px solid; }
+    .sched-item.start { background: var(--green-light); border-color: var(--green-border); }
+    .sched-item.end { background: var(--red-light); border-color: var(--red-border); }
+    .sched-item .k { font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+    .sched-item .v { font-size: 1.12rem; font-weight: 800; color: var(--text); }
+    .sched-item .d { font-size: 0.8rem; color: var(--muted); }
+    .lobby-note { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+    .btn-start:disabled, .btn-start:disabled:hover { background: #94a3b8; box-shadow: none; transform: none; filter: none; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <div class="container no-print">
+    <!-- Main Header (Section 2) -->
+    <header class="brand-header">
+      <div class="title-green-box">🎯 CLERKSHIP CHAMPION 🏆</div>
+      <div class="subtitle-color-box">🏛️ For WBPSC Clerkship Exam Part-I 📝</div>
+      <div class="series-row">
+        <div class="series-yellow-box">📝 Mock Test Series-16 📊</div>
+        <div class="powered-navy-box">DIGITAL STUDIO</div>
+      </div>
+      <div class="ds-contact">এরকম আরো মক টেস্ট পেতে এখনই মেসেজ করুন 8653414799</div>
+    </header>
+
+    <!-- SECTION 5: WELCOME SCREEN -->
+    <section id="welcomeScreen">
+
+      <!-- LIVE WINDOW LOBBY: analog clock, countdown, schedule -->
+      <div class="card lobby" id="lobbyCard">
+        <div id="lobbyStatus" class="lobby-status upcoming"><span class="dot"></span><span id="lobbyStatusText">মক টেস্ট এখনও শুরু হয়নি</span></div>
+        <div class="clock-wrap"><svg id="anaClock" viewBox="0 0 200 200" role="img" aria-label="Analog clock"></svg></div>
+        <div class="clock-now" id="clockNow">--:--:--</div>
+        <div class="clock-date" id="clockDate"></div>
+
+        <div id="cdWrap">
+          <div class="cd-label" id="cdLabel">শুরু হতে বাকি</div>
+          <div class="cd-row">
+            <div class="cd-box"><b id="cdH">00</b><span>ঘণ্টা</span></div>
+            <div class="cd-box"><b id="cdM">00</b><span>মিনিট</span></div>
+            <div class="cd-box"><b id="cdS">00</b><span>সেকেন্ড</span></div>
+          </div>
+        </div>
+
+        <div class="lobby-brand">
+          <div class="l1">This Mock Test is Made and Represented by <b>DIGITAL STUDIO</b></div>
+          <div class="l2">এরকম MOCK TEST কেনার জন্যে এখনই WHATSAPP করুন <a href="https://wa.me/918653414799" target="_blank" rel="noopener">8653414799</a></div>
+        </div>
+
+        <div class="lobby-sched">
+          <div class="sched-item start"><div class="k">🟢 শুরু হবে</div><div class="v">রাত 10:00 টা</div><div class="d">মঙ্গলবার, 15 ডিসেম্বর 2026</div></div>
+          <div class="sched-item end"><div class="k">🔴 শেষ হবে</div><div class="v">রাত 11:30 টা</div><div class="d">মঙ্গলবার, 15 ডিসেম্বর 2026</div></div>
+        </div>
+        <div class="lobby-note">⚠️ রাত 11:30 টার পর পরীক্ষা শুরু করা যাবে না। দেরিতে শুরু করলেও পরীক্ষা রাত 11:30 টায় নিজে থেকেই জমা হয়ে যাবে।</div>
+      </div>
+      <div class="card welcome-hero">
+        <h1 class="welcome-greeting">আজকের Clerkship Mock Test Series-এ তোমাকে আন্তরিক শুভেচ্ছা।</h1>
+        <p class="welcome-sub">প্রতিটি প্রশ্ন মনোযোগ দিয়ে পড়ো এবং নিজের প্রস্তুতি যাচাই করো। নির্দিষ্ট সময়ের মধ্যে সমস্ত প্রশ্নের উত্তর দেওয়ার চেষ্টা করো।</p>
+      </div>
+
+      <div class="card name-card">
+        <label for="nameInput" class="section-title">✍️ What is your name?</label>
+        <input type="text" id="nameInput" maxlength="40" placeholder="Type your name in English" autocomplete="off" />
+        <div class="name-err" id="nameErr"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">📌 Today's Mock Test Session</div>
+        <div class="session-grid">
+          <div class="session-card"><span class="label">Total Questions</span><span class="val">100</span></div>
+          <div class="session-card"><span class="label">Total Marks</span><span class="val">100</span></div>
+          <div class="session-card"><span class="label">Total Time</span><span class="val">90 Minutes</span></div>
+          <div class="session-card"><span class="label">Negative Marking</span><span class="val">0.25 / Wrong</span></div>
+          <div class="session-card"><span class="label">Difficulty</span><span class="val">Moderate</span></div>
+          <div class="session-card"><span class="label">Language</span><span class="val">Bengali</span></div>
+        </div>
+      </div>
+
+      <div class="pattern-box">
+        <div class="section-title">📊 নম্বর বিভাজন (Exam Pattern)</div>
+        <div class="pattern-grid">
+          <div class="pattern-card">
+            <span class="p-name">📕 General Studies</span>
+            <span class="p-meta">40 প্রশ্ন, 40 নম্বর</span>
+          </div>
+          <div class="pattern-card">
+            <span class="p-name">🧮 Arithmetic</span>
+            <span class="p-meta">30 প্রশ্ন, 30 নম্বর</span>
+          </div>
+          <div class="pattern-card">
+            <span class="p-name">📘 English</span>
+            <span class="p-meta">30 প্রশ্ন, 30 নম্বর</span>
+          </div>
+          <div class="pattern-card total">
+            <span class="p-name">📋 মোট (Total)</span>
+            <span class="p-meta">100 প্রশ্ন, 100 নম্বর</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-box">
+        <div class="section-title" style="color:#b91c1c;">📜 পরীক্ষার নির্দেশাবলী (Instructions)</div>
+        <ul class="instructions-list">
+          <li>প্রতিটি প্রশ্নের জন্য ১ নম্বর বরাদ্দ।</li>
+          <li>প্রতিটি ভুল উত্তরের জন্য ০.২৫ নম্বর কাটা হবে।</li>
+          <li>জমা দেওয়ার আগে পর্যন্ত উত্তর বদলানো যাবে।</li>
+          <li>পরীক্ষা চলাকালীন সঠিক/ভুল দেখানো হবে না; জমা দেওয়ার পর স্কোর ও Your Response দেখতে পাবে।</li>
+          <li>পরীক্ষা শুরু করার পর টাইমার চালু হবে।</li>
+          <li>নির্ধারিত সময় শেষ হলে পরীক্ষা স্বয়ংক্রিয়ভাবে জমা হবে।</li>
+        </ul>
+      </div>
+
+      <div class="start-wrap">
+        <button type="button" id="startBtn" class="btn-start">🚀 START MOCK TEST</button>
+      </div>
+    </section>
+
+    <!-- SECTION 6-9: EXAMINATION SCREEN -->
+    <section id="examScreen" class="hidden">
+      <div class="exam-topbar">
+        <div class="topbar-left">
+          <span class="q-counter-pill" id="topQCounter">প্রশ্ন 1 / 100</span>
+          <span class="subject-pill" id="topSubjectPill">General Studies</span>
+        </div>
+        <div class="timer-box" id="timerBox">
+          <span>⏱️</span>
+          <span id="timerDisplay">90:00</span>
+        </div>
+      </div>
+
+      <div id="timerAlertBanner" class="timer-alert-banner"></div>
+
+      <div class="exam-layout">
+        <div class="question-card">
+          <div class="q-header">
+            <span class="q-num-badge" id="qNumBadge">প্রশ্ন নং 1</span>
+            <span class="q-marks-badge">মান: +1 | নেগেটিভ: -0.25</span>
+          </div>
+          <div class="q-text" id="qText"></div>
+          <div class="options-list" id="optionsList"></div>
+
+          <div class="nav-actions-wrap">
+            <div class="prev-next-row">
+              <button type="button" id="prevBtn" class="btn-prev">⬅ PREVIOUS QUESTION</button>
+              <button type="button" id="nextBtn" class="btn-next">NEXT QUESTION ➡</button>
+            </div>
+            <button type="button" id="submitBtn" class="btn-submit">🏁 SUBMIT MOCK TEST</button>
+          </div>
+        </div>
+
+        <aside class="palette-card">
+          <button type="button" id="paletteToggleBtn" class="palette-toggle-btn">
+            <span>🧭 Question Navigator</span>
+            <span id="paletteToggleIcon">▼</span>
+          </button>
+          <div id="paletteBody" class="palette-body collapsed">
+            <div class="progress-wrap">
+              <div class="progress-meta">
+                <span>অগ্রগতি (Progress)</span>
+                <span id="progressText">0 / 100</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+            </div>
+
+            <div class="palette-stats">
+              <div class="p-stat ans">উত্তর দেওয়া: <span id="ansCount">0</span></div>
+              <div class="p-stat unans">বাকি আছে: <span id="unansCount">100</span></div>
+            </div>
+
+            <div class="palette-legend">
+              <span><i class="legend-dot" style="background:#f8fafc;border:1px solid #94a3b8;"></i>Unanswered</span>
+              <span><i class="legend-dot" style="background:#2563eb;"></i>Answered</span>
+            </div>
+
+            <div class="subject-tabs">
+              <button type="button" class="sub-tab active" data-filter="all">All (100)</button>
+              <button type="button" class="sub-tab" data-filter="General Studies">GS (40)</button>
+              <button type="button" class="sub-tab" data-filter="Arithmetic">Math (30)</button>
+              <button type="button" class="sub-tab" data-filter="English">Eng (30)</button>
+            </div>
+
+            <div class="palette-grid" id="paletteGrid"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 10-15: RESULT DASHBOARD -->
+    <section id="resultScreen" class="hidden">
+      <div class="perf-banner">🏆 Your Performance 📊</div>
+
+      <!-- Yellow-bordered summary cards (Section 11) -->
+      <div class="yellow-stats-grid">
+        <div class="yellow-stat-card"><span class="s-lbl">Total Questions</span><span class="s-val" id="yTotalQ">100</span></div>
+        <div class="yellow-stat-card"><span class="s-lbl">Final Score</span><span class="s-val" id="yFinalScore">0</span></div>
+        <div class="yellow-stat-card"><span class="s-lbl">Score Percentage</span><span class="s-val" id="yPct">0%</span></div>
+        <div class="yellow-stat-card"><span class="s-lbl">Attempted Questions</span><span class="s-val" id="yAttempted">0</span></div>
+        <div class="yellow-stat-card"><span class="s-lbl">Not Answered</span><span class="s-val" id="yUnans">100</span></div>
+      </div>
+
+      <!-- Deep-blue & colored detailed statistics (Sections 10 & 11) -->
+      <div class="card">
+        <div class="section-title">📈 বিস্তারিত ফলাফল (Detailed Score Breakdown)</div>
+        <div class="deep-blue-grid">
+          <div class="blue-stat-card"><div class="b-lbl">Total Questions</div><div class="b-val" id="dTotalQ">100</div></div>
+          <div class="blue-stat-card"><div class="b-lbl">Total Marks</div><div class="b-val" id="dTotalM">100</div></div>
+          <div class="blue-stat-card"><div class="b-lbl">Attempted</div><div class="b-val" id="dAttempted">0</div></div>
+          <div class="blue-stat-card"><div class="b-lbl">Unanswered</div><div class="b-val" id="dUnans">100</div></div>
+          <div class="blue-stat-card green-card"><div class="b-lbl">Correct Answers</div><div class="b-val" id="dCorrect">0</div></div>
+          <div class="blue-stat-card red-card"><div class="b-lbl">Incorrect Answers</div><div class="b-val" id="dIncorrect">0</div></div>
+          <div class="blue-stat-card green-card"><div class="b-lbl">Total Positive Marks</div><div class="b-val" id="dPos">+0.00</div></div>
+          <div class="blue-stat-card shadow-red-card"><div class="b-lbl">Total Negative Marks</div><div class="b-val" id="dNeg">-0.00</div></div>
+          <div class="blue-stat-card final-prominent"><div class="b-lbl">Final Score</div><div class="b-val" id="dFinal">0.00</div></div>
+          <div class="blue-stat-card final-prominent"><div class="b-lbl">Score Percentage</div><div class="b-val" id="dPct">0.00%</div></div>
+        </div>
+
+        <div class="visual-perf-wrap">
+          <div class="donut-box">
+            <svg width="160" height="160" viewBox="0 0 160 160" aria-label="Performance Chart">
+              <circle cx="80" cy="80" r="62" fill="none" stroke="#e2e8f0" stroke-width="18"></circle>
+              <circle id="svgCorrectArc" cx="80" cy="80" r="62" fill="none" stroke="#16a34a" stroke-width="18" stroke-dasharray="0 390" transform="rotate(-90 80 80)"></circle>
+              <circle id="svgWrongArc" cx="80" cy="80" r="62" fill="none" stroke="#dc2626" stroke-width="18" stroke-dasharray="0 390" transform="rotate(-90 80 80)"></circle>
+              <text x="80" y="76" text-anchor="middle" font-size="20" font-weight="800" fill="#0f2557" id="svgCenterScore">0</text>
+              <text x="80" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">out of 100</text>
+            </svg>
+          </div>
+          <div class="motivation-box" id="motivationBox" style="display:none"></div>
+        </div>
+      </div>
+
+      <div class="card coach-card" id="coachCard"></div>
+
+      <div class="action-bar-results">
+        <button type="button" id="yourRespBtn" class="btn-all-review">📋 Your Response</button>
+        <button type="button" id="downloadPdfBtn" class="btn-pdf-bw">📥 Download Full Mock Test as PDF</button>
+        <button type="button" id="restartBtn" class="btn-prev">🔄 নতুন করে শুরু করুন</button>
+      </div>
+
+      <!-- SECTION 12: TODAY'S SCORE CERTIFICATE -->
+      <div class="cert-section" id="certificateSection">
+        <div class="section-title">🎓 Today's Score Certificate (JPG Download)</div>
+        <div class="cert-controls">
+          <button type="button" id="downloadCertBtn" class="btn-cert-download">🏆 Download Today's Score Certificate</button>
+        </div>
+        <div id="certMsg" class="cert-msg"></div>
+        <div id="certPreviewWrap" class="cert-preview-wrap">
+          <img id="certPreviewImg" alt="Score Certificate Preview" />
+        </div>
+      </div>
+
+      <div class="ds-footer"><b>DIGITAL STUDIO</b><span>এরকম আরো মক টেস্ট পেতে এখনই মেসেজ করুন 8653414799</span></div>
+    </section>
+
+    <section id="responseScreen" class="hidden">
+      <div class="perf-banner">📋 Your Response</div>
+      <div id="respListView">
+        <button type="button" id="respBackBtn" class="btn-prev">⬅ Back to Result</button>
+        <div class="resp-list" id="respList"></div>
+      </div>
+      <div id="respDetailView" class="card hidden">
+        <div class="q-header"><span class="q-num-badge" id="rdBadge"></span><span class="q-marks-badge" id="rdStatus"></span></div>
+        <div class="q-text" id="rdQ"></div>
+        <div class="options-list" id="rdOpts"></div>
+        <div class="rd-exp" id="rdExp"></div>
+        <div class="prev-next-row" style="margin-top:14px">
+          <button type="button" id="rdPrev" class="btn-prev">⬅ PREVIOUS</button>
+          <button type="button" id="rdNext" class="btn-next">NEXT ➡</button>
+        </div>
+        <button type="button" id="rdListBtn" class="btn-all-review" style="margin-top:10px;width:100%">📋 All Questions</button>
+      </div>
+      <div class="ds-footer"><b>DIGITAL STUDIO</b><span>এরকম আরো মক টেস্ট পেতে এখনই মেসেজ করুন 8653414799</span></div>
+    </section>
+  </div>
+
+  <!-- Submission Confirmation Modal -->
+  <div id="submitModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-title">🏁 পরীক্ষা জমা দিতে চান?</div>
+      <div class="modal-msg" id="submitModalMsg"></div>
+      <div class="modal-actions">
+        <button type="button" id="cancelSubmitBtn" class="modal-btn modal-cancel">বাতিল করুন</button>
+        <button type="button" id="confirmSubmitBtn" class="modal-btn modal-confirm">হ্যাঁ, জমা দিন</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden Print Container for Full Mock Test PDF (Section 14) -->
+  <div id="printReportRoot"></div>
+
+  <div id="toast"></div>
+
+  <script>
+    const QUESTIONS = [
+      // GENERAL STUDIES (1 - 40)
+      { id: 1, subject: "General Studies", q: "The Governor of an Indian State is appointed by", options: { A: "Prime Minister of India", B: "Home Minister", C: "President of India", D: "The Chief Justice of the Supreme Court" }, ans: "C", exp: "সংবিধানের ১৫৫ নম্বর অনুচ্ছেদ অনুযায়ী ভারতের রাষ্ট্রপতি তাঁর স্বাক্ষর ও সিলমোহরযুক্ত পরোয়ানার মাধ্যমে রাজ্যের রাজ্যপালকে নিয়োগ করেন। অনুচ্ছেদ ১৫৬ অনুযায়ী রাজ্যপাল রাষ্ট্রপতির সন্তুষ্টি অনুযায়ী সাধারণত ৫ বছর পদে বহাল থাকেন।" },
+      { id: 2, subject: "General Studies", q: "Which one of the following ports is not in Pakistan?", options: { A: "Karachi", B: "Gwader", C: "Pasni", D: "Bandar Abbas" }, ans: "D", exp: "করাচি (সিন্ধু), গোয়াদর (বালুচিস্তান) ও পাসনি (বালুচিস্তান) আরব সাগরের তীরে অবস্থিত পাকিস্তানের বন্দর। অন্যদিকে বন্দর আব্বাস হলো ইরানের প্রধান বন্দর, যা হরমুজ প্রণালীর তীরে অবস্থিত।" },
+      { id: 3, subject: "General Studies", q: "The capital of Australia is", options: { A: "Melbourne", B: "Sydney", C: "Canberra", D: "Perth" }, ans: "C", exp: "অস্ট্রেলিয়ার রাজধানী ক্যানবেরা। এটি একটি পরিকল্পিত শহর, যা সিডনি ও মেলবোর্নের মধ্যে সমঝোতা হিসেবে নির্বাচিত হয়েছিল। ১৯২৭ সাল পর্যন্ত মেলবোর্ন অস্থায়ী রাজধানী ছিল।" },
+      { id: 4, subject: "General Studies", q: "Which one of the following states criticised India for abrogation of Article 370 of Indian Constitution?", options: { A: "Bangladesh", B: "UAE", C: "Turkey", D: "Saudi Arabia" }, ans: "C", exp: "২০১৯ সালের আগস্টে ভারত জম্মু ও কাশ্মীরের ৩৭০ ধারা বাতিল করলে তুরস্ক প্রকাশ্যে এর সমালোচনা করে ও পাকিস্তানের অবস্থানকে সমর্থন জানায়। বাংলাদেশ, সংযুক্ত আরব আমিরশাহী ও সৌদি আরব একে ভারতের অভ্যন্তরীণ বিষয় বলে উল্লেখ করে।" },
+      { id: 5, subject: "General Studies", q: "In which year did India host the Commonwealth Games?", options: { A: "1990", B: "2010", C: "2014", D: "2018" }, ans: "B", exp: "ভারত ২০১০ সালের ৩ থেকে ১৪ অক্টোবর নতুন দিল্লিতে ১৯তম কমনওয়েলথ গেমস আয়োজন করেছিল। এর আগে ভারত ১৯৫১ ও ১৯৮২ সালে এশিয়ান গেমস আয়োজন করে।" },
+      { id: 6, subject: "General Studies", q: "The 2020 summer olympic games will be held in", options: { A: "Tokyo", B: "Beijing", C: "Paris", D: "Moscow" }, ans: "A", exp: "২০২০ সালের গ্রীষ্মকালীন অলিম্পিক (XXXII Olympiad) জাপানের টোকিওতে অনুষ্ঠিত হওয়ার কথা ছিল (কোভিড-১৯ মহামারির কারণে ২০২১ সালে 'টোকিও ২০২০' নামে অনুষ্ঠিত হয়)।" },
+      { id: 7, subject: "General Studies", q: "Who among the following Nobel Laureates did not have any significant connection with Kolkata?", options: { A: "Mother Teresa", B: "H. G. Khorana", C: "C. V. Raman", D: "Avijit Binayak Bandyopadhyay" }, ans: "B", exp: "মাদার টেরেসা (শান্তি, ১৯৭৯), সি. ভি. রমন (পদার্থবিদ্যা, ১৯৩০ - কলকাতার IACS-এ গবেষণা) এবং অভিজিৎ বিনায়ক বন্দ্যোপাধ্যায় (অর্থনীতি, ২০১৯ - প্রেসিডেন্সি কলেজ) কলকাতার সাথে যুক্ত ছিলেন। হরগোবিন্দ খোরানা (চিকিৎসাবিজ্ঞান, ১৯৬৮) লাহোর ও লিভারপুলে পড়াশোনা করে আমেরিকায় গবেষণা করেন; তাঁর কলকাতার সাথে উল্লেখযোগ্য যোগ ছিল না।" },
+      { id: 8, subject: "General Studies", q: "Which one of the following states is not a member of BIMSTEC?", options: { A: "Pakistan", B: "Myanmar", C: "Sri Lanka", D: "India" }, ans: "A", exp: "BIMSTEC-এর পূর্ণরূপ Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation। এর ৭টি সদস্য দেশ হলো বাংলাদেশ, ভুটান, ভারত, মায়ানমার, নেপাল, শ্রীলঙ্কা ও থাইল্যান্ড। পাকিস্তান এর সদস্য নয় (সদর দপ্তর: ঢাকা)।" },
+      { id: 9, subject: "General Studies", q: "Keshav Maharaj is a cricketer who plays for", options: { A: "West Indies", B: "England", C: "South Africa", D: "India" }, ans: "C", exp: "কেশব মহারাজ দক্ষিণ আফ্রিকার একজন বাঁ-হাতি স্পিনার। তিনি ভারতীয় বংশোদ্ভূত এবং ডারবান থেকে এসেছেন।" },
+      { id: 10, subject: "General Studies", q: "Who among the following was the first President of Indian National Congress?", options: { A: "Dadabhai Naoroji", B: "Allan Octavian Hume", C: "W. C. Bonnerjee", D: "Surendra Nath Banerjee" }, ans: "C", exp: "১৮৮৫ সালে বোম্বাইয়ের গোকুলদাস তেজপাল সংস্কৃত কলেজে ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশন অনুষ্ঠিত হয় এবং এর প্রথম সভাপতি ছিলেন উমেশচন্দ্র বন্দ্যোপাধ্যায় (W. C. Bonnerjee)।" },
+      { id: 11, subject: "General Studies", q: "Who is currently the Governor of Jammu and Kashmir?", options: { A: "N. N. Vohra", B: "Jagmohan", C: "Satya Pal Malik", D: "Girish Chandra Saxena" }, ans: "C", exp: "২০১৯ সালের পরীক্ষার সময় সত্য পাল মালিক জম্মু ও কাশ্মীরের রাজ্যপাল ছিলেন (পরবর্তীতে ৩১ অক্টোবর ২০১৯ রাজ্যটি দুটি কেন্দ্রশাসিত অঞ্চলে বিভক্ত হলে জি. সি. মুর্মু প্রথম লেফটেন্যান্ট গভর্নর হন)।" },
+      { id: 12, subject: "General Studies", q: "Which one of the following is correctly matched: sports persons and games", options: { A: "Christiano Ronaldo - Cricket", B: "Simona Halep - Tennis", C: "Tiger Woods - Billiards", D: "Joe Root - Foot ball" }, ans: "B", exp: "রোমানিয়ার সিমোনা হালেপ একজন পেশাদার টেনিস খেলোয়াড় (ফ্রেঞ্চ ওপেন ২০১৮ ও উইম্বলডন ২০১৯ জয়ী)। রোনাল্ডো ফুটবলার, টাইগার উডস গল্ফার এবং জো রুট ইংরেজ ক্রিকেটার।" },
+      { id: 13, subject: "General Studies", q: "India's 'Look East' policy was launched by", options: { A: "Narasimha Rao", B: "Atal Behari Vajpayee", C: "Manmohan Singh", D: "Narendra Modi" }, ans: "A", exp: "১৯৯১-৯২ সালে প্রধানমন্ত্রী পি. ভি. নরসিমা রাও দক্ষিণ-পূর্ব এশিয়ার দেশগুলির সাথে অর্থনৈতিক ও কৌশলগত সম্পর্ক মজবুত করতে 'Look East Policy' চালু করেন। ২০১৪ সালে এটিকে 'Act East Policy'-তে উন্নীত করা হয়।" },
+      { id: 14, subject: "General Studies", q: "Who was the first Chairman of India's Atomic Energy Commission?", options: { A: "Homi Bhabha", B: "Vikram Sarabhai", C: "R. Chidambaram", D: "H. N. Sethna" }, ans: "A", exp: "ভারতের পরমাণু কর্মসূচির জনক ড. হোমি জাহাঙ্গীর ভাবা ১৯৪৮ সালে প্রতিষ্ঠিত ভারতের পরমাণু শক্তি কমিশনের (AEC) প্রথম চেয়ারম্যান ছিলেন।" },
+      { id: 15, subject: "General Studies", q: "The 2019 Nobel Prize for Peace was awarded to", options: { A: "Xi Jinping", B: "Abiy Ahmed", C: "Greta Thunberg", D: "Malala Yousufzai" }, ans: "B", exp: "ইথিওপিয়ার প্রধানমন্ত্রী আবি আহমেদ আলি প্রতিবেশী ইরিত্রিয়ার সাথে সীমান্ত বিরোধ মিটিয়ে শান্তি প্রতিষ্ঠার জন্য ২০১৯ সালে নোবেল শান্তি পুরস্কার লাভ করেন।" },
+      { id: 16, subject: "General Studies", q: "The first Indian Governor General of independent India was", options: { A: "Dr. Rajendra Prasad", B: "C. Rajagopalachari", C: "Dr. B.R. Ambedkar", D: "Dr. S. Radhakrishnan" }, ans: "B", exp: "স্বাধীন ভারতের প্রথম ভারতীয় (এবং শেষ) গভর্নর জেনারেল ছিলেন চক্রবর্তী রাজা গোপালাচারী (১৯৪৮-১৯৫০)। লর্ড মাউন্টব্যাটেন ছিলেন স্বাধীন ভারতের প্রথম গভর্নর জেনারেল।" },
+      { id: 17, subject: "General Studies", q: "When did Alexander invade India?", options: { A: "323 B.C.", B: "325 B.C.", C: "326 B.C.", D: "327 B.C." }, ans: "C", exp: "আলেকজান্ডার খ্রিস্টপূর্ব ৩২৬ অব্দে ভারত আক্রমণ করেন এবং ঝিলাম (হিদাস্পিস) নদীর তীরে রাজা পুরুর সাথে যুদ্ধ করেন। খ্রিস্টপূর্ব ৩২৩ অব্দে ব্যাবিলনে তাঁর মৃত্যু হয়।" },
+      { id: 18, subject: "General Studies", q: "Turkey recently launched an attack on the Kurds residing in", options: { A: "Iran", B: "Iraq", C: "Syria", D: "Saudi Arabia" }, ans: "C", exp: "২০১৯ সালের অক্টোবরে তুরস্ক উত্তর-পূর্ব সিরিয়ায় বসবাসকারী কুর্দিদের বিরুদ্ধে 'অপারেশন পিস স্প্রিং' সামরিক অভিযান শুরু করে।" },
+      { id: 19, subject: "General Studies", q: "Who among the following is not a recipient of the Nobel Prize in literature?", options: { A: "Toni Morrison", B: "Gabriela Mistral", C: "Arundhati Roy", D: "Olga Tokarczuk" }, ans: "C", exp: "টনি মরিসন (১৯৯৩), গ্যাব্রিয়েলা মিস্ত্রাল (১৯৪৫) ও ওলগা তোকারচুক (২০১৮-র পুরস্কার ২০১৯-এ ঘোষিত) সাহিত্যে নোবেল পেয়েছেন। অরুন্ধতী রায় ১৯৯৭ সালে 'The God of Small Things'-এর জন্য বুকার পুরস্কার পেয়েছিলেন, নোবেল পাননি।" },
+      { id: 20, subject: "General Studies", q: "Rabindra Nath Tagore gave up his Knighthood in", options: { A: "1905", B: "1911", C: "1914", D: "1919" }, ans: "D", exp: "১৯১৯ সালের ১৩ এপ্রিল জালিয়ানওয়ালাবাগ হত্যাকাণ্ডের প্রতিবাদে রবীন্দ্রনাথ ঠাকুর ১৯১৫ সালে প্রাপ্ত 'নাইটহুড' উপাধি ত্যাগ করেন এবং ভাইসরয় লর্ড চেমসফোর্ডকে চিঠি লেখেন।" },
+      { id: 21, subject: "General Studies", q: "Which of the following states in India is not a tea-growing state?", options: { A: "Assam", B: "Tripura", C: "Madhya Pradesh", D: "West Bengal" }, ans: "C", exp: "অসম, পশ্চিমবঙ্গ (দার্জিলিং, ডুয়ার্স, তরাই) ও ত্রিপুরা ভারতের অন্যতম চা-উৎপাদক রাজ্য। মালভূমি অঞ্চল হওয়ায় মধ্যপ্রদেশে চা চাষ হয় না।" },
+      { id: 22, subject: "General Studies", q: "In which of the following states the head of India's diplomatic mission is designated 'High Commissioner'?", options: { A: "USA", B: "UK", C: "Germany", D: "Russia" }, ans: "B", exp: "কমনওয়েলথভুক্ত দেশগুলিতে (যেমন যুক্তরাজ্য/UK, কানাডা, অস্ট্রেলিয়া) ভারতের কূটনৈতিক মিশনের প্রধানকে 'হাই কমিশনার' বলা হয়। কমনওয়েলথ বহির্ভূত দেশে (USA, জার্মানি, রাশিয়া) 'অ্যাম্বাসেডর' বলা হয়।" },
+      { id: 23, subject: "General Studies", q: "Usain Bolt is a", options: { A: "Long distance runner", B: "Swimmer", C: "Basket ball player", D: "Archer" }, ans: "A", exp: "জামাইকার উসেইন বোল্ট প্রকৃতপক্ষে একজন বিশ্ববিখ্যাত স্প্রিন্টার (১০০ মি ও ২০০ মি দৌড়বিদ)। প্রদত্ত বিকল্পগুলির মধ্যে বাকি তিনটি (সাঁতারু, বাস্কেটবল, তিরন্দাজ) সম্পূর্ণ ভুল হওয়ায় 'Long distance runner' (দৌড়বিদ) উত্তর হিসেবে গৃহীত।" },
+      { id: 24, subject: "General Studies", q: "Which among the following rivers originate from the Himalayas?", options: { A: "Damodar", B: "Cauvery", C: "The Bramhaputra", D: "Narmada" }, ans: "C", exp: "ব্রহ্মপুত্র নদ তিব্বতের মানস সরোবরের কাছে হিমালয়ের চেমায়ুংদুং (আংসি) হিমবাহ থেকে উৎপন্ন হয়েছে। দামোদর ছোটনাগপুর মালভূমি, কাবেরী পশ্চিমঘাটের ব্রহ্মগিরি পাহাড় এবং নর্মদা অমরকণ্টক থেকে উৎপন্ন।" },
+      { id: 25, subject: "General Studies", q: "Who among the following was not a hockey player?", options: { A: "Dhan Chand", B: "Milkha Singh", C: "Sardar Singh", D: "Sandeep Singh" }, ans: "B", exp: "ধ্যানচাঁদ, সরদার সিং ও সন্দীপ সিং ভারতের প্রখ্যাত হকি খেলোয়াড়। 'ফ্লাইং শিখ' মিলখা সিং ছিলেন একজন প্রখ্যাত দৌড়বিদ (স্প্রিন্টার)।" },
+      { id: 26, subject: "General Studies", q: "Which one of the following is not an independent state?", options: { A: "Vanuatu", B: "Netherlands", C: "Alaska", D: "Canada" }, ans: "C", exp: "ভানুয়াতু, নেদারল্যান্ডস ও কানাডা স্বাধীন সার্বভৌম রাষ্ট্র। আলাস্কা কোনো স্বাধীন দেশ নয়; এটি মার্কিন যুক্তরাষ্ট্রের বৃহত্তম অঙ্গরাজ্য (১৮৬৭ সালে রাশিয়ার কাছ থেকে কেনা)।" },
+      { id: 27, subject: "General Studies", q: "Amarkantak is in", options: { A: "Maharasthra", B: "Madhya Pradesh", C: "Rajasthan", D: "Uttarkhand" }, ans: "B", exp: "অমরকণ্টক মধ্যপ্রদেশের অনুপপুর জেলায় বিন্ধ্য ও সাতপুরা পর্বতমালার সংযোগস্থলে অবস্থিত। এটি নর্মদা ও শোন নদীর উৎসস্থল।" },
+      { id: 28, subject: "General Studies", q: "The ISRO has its Headquarters in", options: { A: "Hyderabad", B: "Bengaluru", C: "Ahmedabad", D: "Thiruvananthapuram" }, ans: "B", exp: "১৯৬৯ সালে প্রতিষ্ঠিত ভারতের মহাকাশ গবেষণা সংস্থা ISRO-এর সদর দপ্তর কর্ণাটকের বেঙ্গালুরুতে (অন্তরীক্ষ ভবন) অবস্থিত।" },
+      { id: 29, subject: "General Studies", q: "Who is currently the Foreign Minister of India?", options: { A: "Ajit Doval", B: "Rajnath Singh", C: "Vijay Gokhale", D: "S. Jaishankar" }, ans: "D", exp: "২০১৯ সালের মে মাসে দ্বিতীয় মোদী সরকারে ড. এস. জয়শঙ্কর ভারতের বিদেশমন্ত্রী (External Affairs Minister) নিযুক্ত হন। অজিত ডোভাল জাতীয় নিরাপত্তা উপদেষ্টা এবং রাজনাথ সিং প্রতিরক্ষামন্ত্রী।" },
+      { id: 30, subject: "General Studies", q: "Which one of the following countries was recently in the news for burning of the World's largest rain forest?", options: { A: "Mexico", B: "Brazil", C: "Venezuela", D: "Ecuador" }, ans: "B", exp: "২০১৯ সালের আগস্টে বিশ্বের বৃহত্তম চিরহরিৎ অরণ্য আমাজনে ভয়াবহ দাবানল লাগে। আমাজন অরণ্যের অধিকাংশ অংশ ব্রাজিলে অবস্থিত।" },
+      { id: 31, subject: "General Studies", q: "Which one of the following does not cause global warming?", options: { A: "Burning of fossil fuels", B: "Petrol cars", C: "Solar energy", D: "Deforestation" }, ans: "C", exp: "জীবাশ্ম জ্বালানি দহন, পেট্রোল গাড়ির ধোঁয়া এবং বননিধনের ফলে গ্রিনহাউস গ্যাস (CO₂) বৃদ্ধি পায় ও বিশ্ব উষ্ণায়ন ঘটে। সৌরশক্তি পরিবেশবান্ধব ও পুনর্নবীকরণযোগ্য শক্তি, যা বিশ্ব উষ্ণায়ন ঘটায় না।" },
+      { id: 32, subject: "General Studies", q: "Identify the statement that wrongly depicts Mamallapuram as", options: { A: "a UNESCO cultural heritage site.", B: "the ancient capital of the Pallva Kingdom.", C: "home to the development of Kathakali dance form.", D: "a tourist spot." }, ans: "C", exp: "তামিলনাড়ুর মামল্লপুরম (মহাবলীপুরম) একটি ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান, পল্লব রাজাদের প্রাচীন বন্দর/নগরী ও পর্যটন কেন্দ্র। কথাকলি কেরলের শাস্ত্রীয় নৃত্য, মামল্লপুরমের নয়—তাই (C) ভুল বিবৃতি।" },
+      { id: 33, subject: "General Studies", q: "Where did the INA unfurl the Indian flag after defeating the British on 14th April 1944?", options: { A: "Imphal", B: "Moirang", C: "Kohima", D: "Moreh" }, ans: "B", exp: "১৯৪৪ সালের ১৪ এপ্রিল আজাদ হিন্দ ফৌজের (INA) কর্নেল শওকত মালিক মণিপুরের মৈরাং-এ (Moirang) প্রথম ভারতীয় ভূখণ্ডে তেরঙ্গা পতাকা উত্তোলন করেন।" },
+      { id: 34, subject: "General Studies", q: "The book 'Asani Sanket' was written by", options: { A: "Bibhuti Bhusan Bandyopadhyaya", B: "Manik Bandyopadhyaya", C: "Samaresh Bose", D: "Sirshendu Mukhopadhyaya" }, ans: "A", exp: "১৯৪৩ সালের বাংলার মন্বন্তরের পটভূমিতে রচিত বিখ্যাত উপন্যাস 'অশনি সংকেত'-এর লেখক বিভূতিভূষণ বন্দ্যোপাধ্যায়। ১৯৭৩ সালে সত্যজিৎ রায় এটি চলচ্চিত্রায়িত করেন।" },
+      { id: 35, subject: "General Studies", q: "In the 2019 Parliamentary elections, Rahul Gandhi was elected from", options: { A: "Amethi", B: "Wayanad", C: "Thiruvananthapuram", D: "Medak" }, ans: "B", exp: "২০১৯ সালের লোকসভা নির্বাচনে রাহুল গান্ধী আমেঠি ও ওয়েনাড দুটি আসন থেকে লড়েন। তিনি আমেঠিতে পরাজিত হলেও কেরলের ওয়েনাড থেকে বিপুল ভোটে জয়ী হন।" },
+      { id: 36, subject: "General Studies", q: "Which Indian cricketer has scored the highest number of double centuries in Tests?", options: { A: "Sunil Gavaskar", B: "Virat Kohli", C: "Sachin Tendulkar", D: "Virendra Shewag" }, ans: "B", exp: "ভারতীয় ক্রিকেটারদের মধ্যে টেস্ট ক্রিকেটে সর্বোচ্চ ৭টি দ্বিশতরান (Double Century) করেছেন বিরাট কোহলি। শচীন তেন্ডুলকর ও বীরেন্দ্র সেহবাগের রয়েছে ৬টি করে।" },
+      { id: 37, subject: "General Studies", q: "Which was not a Portuguese colony in India?", options: { A: "Pondicherry", B: "Chandannagar", C: "Goa", D: "Andaman and Nicobar Islands" }, ans: "D", exp: "গোয়া, দমন, দিউ ও দাদরা নগর হাভেলি পর্তুগিজ উপনিবেশ ছিল। পন্ডিচেরি ও চন্দননগর ছিল ফরাসি উপনিবেশ। আন্দামান ও নিকোবর দ্বীপপুঞ্জ কখনোই পর্তুগিজ উপনিবেশ ছিল না (প্রশ্নপত্রে প্রদত্ত সঠিক উত্তর D)।" },
+      { id: 38, subject: "General Studies", q: "Kamarpukur, the birth place of Sri Sri Ramkrishna, is in", options: { A: "Howrah", B: "Hooghly", C: "East Bardhaman", D: "Nadia" }, ans: "B", exp: "শ্রীশ্রী রামকৃষ্ণ পরমহংসদেবের জন্মস্থান কামারপুকুর পশ্চিমবঙ্গের হুগলি জেলার আরামবাগ মহকুমায় অবস্থিত (জন্ম: ১৮৩৬)।" },
+      { id: 39, subject: "General Studies", q: "Swami Vivekananda delivered his Chicago Addresses in", options: { A: "1890", B: "1892", C: "1893", D: "1894" }, ans: "C", exp: "স্বামী বিবেকানন্দ ১৮৯৩ সালের ১১ সেপ্টেম্বর শিকাগোর বিশ্ব ধর্ম মহাসভায় তাঁর ঐতিহাসিক ভাষণ দেন। তিনি ১৮৯৭ সালে রামকৃষ্ণ মিশন প্রতিষ্ঠা করেন।" },
+      { id: 40, subject: "General Studies", q: "From which parliamentary constituency did Prime Minister come in 2019 elections?", options: { A: "Lucknow", B: "Varanasi", C: "Raebareli", D: "Ahmedabad" }, ans: "B", exp: "২০১৯ সালের লোকসভা নির্বাচনে প্রধানমন্ত্রী নরেন্দ্র মোদী উত্তরপ্রদেশের বারাণসী কেন্দ্র থেকে পুনর্নির্বাচিত হন।" },
+
+      // ARITHMETIC (41 - 70)
+      { id: 41, subject: "Arithmetic", q: "A sum of money becomes 4 times of itself in 2 years at compound interest. The rate of interest per annum is", options: { A: "150%", B: "100%", C: "200%", D: "75%" }, ans: "B", exp: "ধরি আসল = P। ২ বছরে সুদ-আসল = P(1 + r/100)² = 4P। অর্থাৎ (1 + r/100)² = 4 ⇒ 1 + r/100 = 2 ⇒ r/100 = 1 ⇒ r = 100%।" },
+      { id: 42, subject: "Arithmetic", q: "A alone can do 1/2 of a work in 5 days and B alone can do 1/3 of the same work in 4 days. How many days working together will they finish the work?", options: { A: "2 2/9 days", B: "3 days", C: "9 days", D: "5 5/11 days" }, ans: "D", exp: "A সম্পূর্ণ কাজটি করে = 5 × 2 = 10 দিনে। B সম্পূর্ণ কাজটি করে = 4 × 3 = 12 দিনে। দুজনে একত্রে ১ দিনে করে = 1/10 + 1/12 = 11/60 অংশ। মোট সময় = 60/11 = 5 5/11 দিন।" },
+      { id: 43, subject: "Arithmetic", q: "What rate per cent is 1 minute 48 seconds to an hour?", options: { A: "1%", B: "2%", C: "3%", D: "4%" }, ans: "C", exp: "১ ঘণ্টা = 3600 সেকেন্ড এবং ১ মিনিট ৪৮ সেকেন্ড = 60 + 48 = 108 সেকেন্ড। নির্ণেয় শতকরা হার = (108 / 3600) × 100 = 3%।" },
+      { id: 44, subject: "Arithmetic", q: "A 60 metre long train is running at a speed of 40 km per hour. It will cross a railway platform 90 metre long in", options: { A: "14 seconds", B: "13.5 seconds", C: "14.5 seconds", D: "13 seconds" }, ans: "B", exp: "মোট অতিক্রান্ত দূরত্ব = 60 + 90 = 150 মিটার। ট্রেনের বেগ = 40 × (5/18) = 100/9 মিটার/সেকেন্ড। সময় = 150 ÷ (100/9) = 13.5 সেকেন্ড।" },
+      { id: 45, subject: "Arithmetic", q: "A fruit seller bought 15 apples for Rs. 12 and sold 12 apples for Rs. 15. How much profit or loss did he make?", options: { A: "56.25% profit", B: "56.35% profit", C: "56.25% loss", D: "56.35% loss" }, ans: "A", exp: "১টি আপেলের ক্রয়মূল্য = 12/15 = 0.80 টাকা। ১টি আপেলের বিক্রয়মূল্য = 15/12 = 1.25 টাকা। লাভ = 1.25 - 0.80 = 0.45 টাকা। লাভের হার = (0.45 / 0.80) × 100 = 56.25% লাভ।" },
+      { id: 46, subject: "Arithmetic", q: "On simplification, 3034 - (1002 / 20.04) is equal to", options: { A: "2543", B: "2984", C: "2993", D: "3029" }, ans: "B", exp: "BODMAS নিয়ম অনুযায়ী প্রথমে বন্ধনীর কাজ: 1002 / 20.04 = 100200 / 2004 = 50। অতএব 3034 - 50 = 2984।" },
+      { id: 47, subject: "Arithmetic", q: "Successive discount of 20% and 25% are equivalent to a single discount of", options: { A: "33%", B: "40%", C: "35%", D: "45%" }, ans: "B", exp: "সমতুল্য একক ছাড় = a + b - (ab/100) = 20 + 25 - (20 × 25)/100 = 45 - 5 = 40%।" },
+      { id: 48, subject: "Arithmetic", q: "15% loss on selling price is what per cent loss on the cost price?", options: { A: "13 1/23%", B: "23 1/3%", C: "13 2/23%", D: "23 2/23%" }, ans: "A", exp: "ধরি বিক্রয়মূল্য = 100 টাকা। ক্ষতি = 15 টাকা। সুতরাং ক্রয়মূল্য = 100 + 15 = 115 টাকা। ক্রয়মূল্যের ওপর ক্ষতির হার = (15 / 115) × 100 = 300/23 = 13 1/23%।" },
+      { id: 49, subject: "Arithmetic", q: "The ratio of the ages of three persons is 7:5:4. The sum of the ages of the first and third exceeds the double of the age of the second person by 5 years. Determine the age of the second person.", options: { A: "20 years", B: "25 years", C: "27 years", D: "30 years" }, ans: "B", exp: "ধরি তিনজনের বয়স যথাক্রমে 7x, 5x এবং 4x। প্রশ্নানুসারে, 7x + 4x = 2(5x) + 5 ⇒ 11x = 10x + 5 ⇒ x = 5। দ্বিতীয় ব্যক্তির বয়স = 5 × 5 = 25 বছর।" },
+      { id: 50, subject: "Arithmetic", q: "Find smallest number which when divided by 20, 42 and 63, leaves the remainder 1 in each case.", options: { A: "1241", B: "1261", C: "1259", D: "1239" }, ans: "B", exp: "20, 42 ও 63-এর ল.সা.গু (LCM) = 1260। নির্ণেয় ক্ষুদ্রতম সংখ্যা = 1260 + 1 = 1261।" },
+      { id: 51, subject: "Arithmetic", q: "If 20 1/2 + 30 1/3 - * = 35 2/3, then the * mark place is", options: { A: "15 1/2", B: "15 1/4", C: "15 1/6", D: "15 1/7" }, ans: "C", exp: "20 1/2 + 30 1/3 = 50 + (1/2 + 1/3) = 50 5/6। অতএব * = 50 5/6 - 35 2/3 = 15 + (5/6 - 4/6) = 15 1/6।" },
+      { id: 52, subject: "Arithmetic", q: "The price of coal is increased by 20%. By what per cent a family should decrease its consumption so that expenditure remains same?", options: { A: "40%", B: "23 1/3%", C: "20%", D: "16 2/3%" }, ans: "D", exp: "খরচ অপরিবর্তিত রাখতে ব্যবহার কমাতে হবে = [r / (100 + r)] × 100 = (20 / 120) × 100 = 16 2/3%।" },
+      { id: 53, subject: "Arithmetic", q: "A tap can empty a tank in 30 minutes while second tap empty it in 20 minutes. If both the taps are kept open, how much time is required to empty the cistern?", options: { A: "12 minutes", B: "25 minutes", C: "50 minutes", D: "55 minutes" }, ans: "A", exp: "দুটো নল একত্রে ১ মিনিটে খালি করে = 1/30 + 1/20 = 5/60 = 1/12 অংশ। সুতরাং সম্পূর্ণ চৌবাচ্চা খালি হতে সময় লাগবে ১২ মিনিট।" },
+      { id: 54, subject: "Arithmetic", q: "A certain principal amounts to Rs. 500 in 3 years and Rs. 540 in 5 years. Find the rate of interest per annum.", options: { A: "52/11 %", B: "50/11 %", C: "56/11 %", D: "54/11 %" }, ans: "B", exp: "২ বছরের সরল সুদ = 540 - 500 = 40 টাকা। ১ বছরের সুদ = 20 টাকা। ৩ বছরের সুদ = 60 টাকা। আসল = 500 - 60 = 440 টাকা। সুদের হার = (20 / 440) × 100 = 50/11 %।" },
+      { id: 55, subject: "Arithmetic", q: "300 gm of sugar solution has 40% sugar in it. How much sugar should be added to make it 50% in the solution?", options: { A: "10 gms", B: "40 gms", C: "60 gms", D: "8 gms" }, ans: "C", exp: "300 গ্রাম দ্রবণে চিনি আছে = 300 × 40% = 120 গ্রাম। ধরি x গ্রাম চিনি যোগ করতে হবে: (120 + x)/(300 + x) = 1/2 ⇒ 240 + 2x = 300 + x ⇒ x = 60 গ্রাম।" },
+      { id: 56, subject: "Arithmetic", q: "If 45337 * 2 be divisible by 11, the * mark digit is", options: { A: "8", B: "6", C: "4", D: "2" }, ans: "A", exp: "১১ দ্বারা বিভাজ্যতার নিয়ম: বিজোড় স্থানের অঙ্কগুলির যোগফল = 4 + 3 + 7 + 2 = 16। জোড় স্থানের অঙ্কগুলির যোগফল = 5 + 3 + * = 8 + *। পার্থক্য ০ হতে হলে 16 - (8 + *) = 0 ⇒ * = 8।" },
+      { id: 57, subject: "Arithmetic", q: "Find the amount on Rs. 625 for 2 years at 4% compound interest, interest being payble annually.", options: { A: "Rs. 756", B: "Rs. 676", C: "Rs. 767", D: "Rs. 675" }, ans: "B", exp: "সমূল চক্রবৃদ্ধি = 625 × (1 + 4/100)² = 625 × (26/25)² = 625 × (676/625) = 676 টাকা।" },
+      { id: 58, subject: "Arithmetic", q: "If A:B = 4:3, B:C = 3:5 and C:D = 10:9 then the ratio A:B:C:D is", options: { A: "8:6:9:10", B: "8:9:6:10", C: "8:6:10:9", D: "6:8:10:9" }, ans: "C", exp: "A:B = 4:3 ও B:C = 3:5 থেকে A:B:C = 4:3:5 = 8:6:10। আবার C:D = 10:9। সুতরাং A:B:C:D = 8:6:10:9।" },
+      { id: 59, subject: "Arithmetic", q: "A alone can do a piece of work in 21 days. B, who is 40% more efficient than A, will finish the work in", options: { A: "10 days", B: "12 days", C: "15 days", D: "18 days" }, ans: "C", exp: "A ও B-এর কর্মদক্ষতার অনুপাত = 100 : 140 = 5 : 7। সময়ের অনুপাত ব্যস্তানুপাতিক অর্থাৎ 7 : 5। B-এর সময় লাগবে = 21 × (5/7) = 15 দিন।" },
+      { id: 60, subject: "Arithmetic", q: "The value of sqrt(0.01 + sqrt(0.0064)) + sqrt(0.16) is", options: { A: "0.4", B: "0.3", C: "0.7", D: "0.8" }, ans: "C", exp: "√0.0064 = 0.08। তাহলে √(0.01 + 0.08) = √0.09 = 0.3। আবার √0.16 = 0.4। মোট মান = 0.3 + 0.4 = 0.7।" },
+      { id: 61, subject: "Arithmetic", q: "Two numbers are in the ratio 3:5 and their HCF 12, their product is", options: { A: "1620", B: "1800", C: "1980", D: "2160" }, ans: "D", exp: "সংখ্যা দুটি হলো 3 × 12 = 36 এবং 5 × 12 = 60। সংখ্যা দুটির গুণফল = 36 × 60 = 2160।" },
+      { id: 62, subject: "Arithmetic", q: "The simplified value of: (8.73^3 + 4.27^3) / (8.73 x 8.73 + 4.27 x 4.27 - 8.73 x 4.27)", options: { A: "11", B: "14", C: "13", D: "15" }, ans: "C", exp: "রাশিটি (a³ + b³) / (a² + b² - ab) আকারে আছে, যার মান (a + b)। এখানে 8.73 + 4.27 = 13।" },
+      { id: 63, subject: "Arithmetic", q: "If 60% of P = 30% of Q, then P = x% of Q. Find x = ?", options: { A: "0.5", B: "2", C: "50", D: "0.005" }, ans: "C", exp: "0.6P = 0.3Q ⇒ P = (0.3/0.6)Q = 0.5Q = Q-এর 50%। অতএব x = 50।" },
+      { id: 64, subject: "Arithmetic", q: "The simple interest on Rs. 400 for 5 years at 6% per annum is", options: { A: "Rs. 140", B: "Rs. 120", C: "Rs. 110", D: "Rs. 124" }, ans: "B", exp: "সরল সুদ (SI) = (P × R × T) / 100 = (400 × 6 × 5) / 100 = 120 টাকা।" },
+      { id: 65, subject: "Arithmetic", q: "The average of 7 consecutive numbers is 20. The largest of these numbers is", options: { A: "24", B: "23", C: "22", D: "25" }, ans: "B", exp: "৭টি ক্রমিক সংখ্যার গড় ২০ হলে মাঝের (৪র্থ) সংখ্যাটি হবে ২০। সংখ্যাগুলি 17, 18, 19, 20, 21, 22, 23। বৃহত্তম সংখ্যাটি হলো 23।" },
+      { id: 66, subject: "Arithmetic", q: "A boat running downstream covers a distance of 24 kms in 4 hours, while for covering the distance upstream it takes 6 hours. What is the speed of the boat in still water?", options: { A: "5.5 km/hr", B: "6 km/hr", C: "3.5 km/hr", D: "5 km/hr" }, ans: "D", exp: "স্রোতের অনুকূলে বেগ = 24/4 = 6 কিমি/ঘণ্টা। স্রোতের প্রতিকূলে বেগ = 24/6 = 4 কিমি/ঘণ্টা। স্থির জলে নৌকার বেগ = (6 + 4)/2 = 5 কিমি/ঘণ্টা।" },
+      { id: 67, subject: "Arithmetic", q: "2/3 rd of a number is 36. Find out 25% of that number.", options: { A: "13.25", B: "13.5", C: "13.51", D: "13.65" }, ans: "B", exp: "সংখ্যাটি N হলে (2/3)N = 36 ⇒ N = 54। 54-এর 25% = 54 / 4 = 13.5।" },
+      { id: 68, subject: "Arithmetic", q: "A number when divided by 119 leaves remainder 19. The same number when divided by 17, will leave remainder", options: { A: "2", B: "7", C: "10", D: "5" }, ans: "A", exp: "যেহেতু 119 সংখ্যাটি 17 দ্বারা বিভাজ্য (17 × 7 = 119), তাই ভাগশেষ 19-কে 17 দিয়ে ভাগ করলেই উত্তর পাওয়া যাবে। 19 ÷ 17 করলে ভাগশেষ থাকে 2।" },
+      { id: 69, subject: "Arithmetic", q: "A person travels from A to B at a speed of 40 kmph and returns by decreasing his speed by 50%. What is his average speed for both the trips?", options: { A: "16 2/3 kmph", B: "26 kmph", C: "36 2/3 kmph", D: "26 2/3 kmph" }, ans: "D", exp: "ফেরার বেগ = 40-এর 50% = 20 কিমি/ঘণ্টা। সমান দূরত্বের গড় বেগ = 2xy/(x + y) = (2 × 40 × 20)/(40 + 20) = 1600/60 = 26 2/3 কিমি/ঘণ্টা।" },
+      { id: 70, subject: "Arithmetic", q: "In a 100m race, A runs at 8 km per hour. If A gives B a start of 4m and still beats him by 15 seconds, find the speed of B in m/sec.", options: { A: "3 7/15 m/sec", B: "3 1/15 m/sec", C: "3 2/15 m/sec", D: "8/5 m/sec" }, ans: "D", exp: "A-এর বেগ = 8 × (5/18) = 20/9 মি/সে। 100 মিটার দৌড়াতে A-এর সময় লাগে = 100 × 9/20 = 45 সেকেন্ড। B দৌড়ায় (100 - 4) = 96 মিটার এবং সময় নেয় 45 + 15 = 60 সেকেন্ড। B-এর বেগ = 96/60 = 8/5 মি/সে।" },
+
+      // ENGLISH (71 - 100)
+      { id: 71, subject: "English", q: "Fill in the blank with an appropriate preposition: The cat sneaked in and sat ______ the little girl.", options: { A: "under", B: "besides", C: "into", D: "beside" }, ans: "D", exp: "'Beside' কথার অর্থ 'পাশে' (by the side of)। 'Besides' মানে 'ছাড়াও/অতিরিক্ত'। এখানে বিড়ালটি ছোট মেয়েটির পাশে বসেছিল বোঝাতে 'beside' সঠিক।" },
+      { id: 72, subject: "English", q: "Complete the idiom: He moved heaven and ______ to get bail for his friend.", options: { A: "hell", B: "sky", C: "cosmos", D: "earth" }, ans: "D", exp: "'Move heaven and earth' একটি প্রচলিত idiom, যার অর্থ 'সম্ভব সমস্ত রকম চেষ্টা করা / আকাশ-পাতাল এক করা'।" },
+      { id: 73, subject: "English", q: "Find out the correct sentence from the list below:", options: { A: "The behaviour of the children were not up to the mark.", B: "The behaviour of the children was not up to the mark.", C: "The behaviours of the children was not up to the mark.", D: "The behaviours of the children were not up to the mark." }, ans: "B", exp: "এখানে বাক্যের মূল কর্তা (Subject) হলো একবচন ও uncountable noun 'behaviour' (children নয়)। তাই singular verb 'was' বসবে এবং 'behaviours' হবে না।" },
+      { id: 74, subject: "English", q: "Change from Active to Passive voice: The tutor taught Ronny Mathematics for two years.", options: { A: "Ronny was taught by the tutor Mathematics for two years.", B: "Mathematics was taught for Ronny by the tutor for two years.", C: "Ronny was taught Mathematics by the tutor for two years.", D: "Ronny was taught by the tutor for two years, Mathematics." }, ans: "C", exp: "'taught' ক্রিয়ার দুটি object রয়েছে ('Ronny' ও 'Mathematics')। Indirect object 'Ronny'-কে subject করে স্বাভাবিক passive গঠন হয়: 'Ronny was taught Mathematics by the tutor for two years.'" },
+      { id: 75, subject: "English", q: "Change from Active to Passive voice: The society will help the poor children with money.", options: { A: "The poor children will be helped by the society with money.", B: "The society will be helped by the poor children with money.", C: "The poor children will receive help from the society with money.", D: "The poor children will help the society with money." }, ans: "A", exp: "Simple future tense-এর passive রূপে 'will help' পরিবর্তিত হয়ে 'will be helped' হয় এবং object 'the poor children' subject হিসেবে প্রথমে বসে।" },
+      { id: 76, subject: "English", q: "Choose the correct form of the verb: Have you heard that Mr. Basu ______ the Chairman of the Executive Committee?", options: { A: "had being appointed", B: "were appointed", C: "was been appointed", D: "has been appointed" }, ans: "D", exp: "বাক্যটি present perfect ('Have you heard') দিয়ে শুরু হয়েছে এবং সাম্প্রতিক ঘটনা বোঝাচ্ছে, তাই singular subject Mr. Basu-এর সাথে 'has been appointed' সঠিক।" },
+      { id: 77, subject: "English", q: "Complete the idiom: The women in the country fought tooth and ______ for liberation.", options: { A: "tongue", B: "mouth", C: "nail", D: "hand" }, ans: "C", exp: "'Tooth and nail' একটি idiom, যার অর্থ 'সর্বশক্তি দিয়ে বা তীব্রভাবে লড়াই করা'।" },
+      { id: 78, subject: "English", q: "Neither of the two brothers Ramesh and Suresh ______ found suitable for the job at the interview held yesterday.", options: { A: "were", B: "are", C: "was", D: "have been" }, ans: "C", exp: "'Neither of'-এর পর সর্বদা singular verb বসে। যেহেতু বাক্যে অতীতের উল্লেখ ('yesterday') আছে, তাই singular past verb 'was' সঠিক।" },
+      { id: 79, subject: "English", q: "Find out from the given words the opposite of 'Dangerous'.", options: { A: "Terrible", B: "Quiet", C: "Safe", D: "Gentle" }, ans: "C", exp: "'Dangerous' (বিপজ্জনক)-এর বিপরীত শব্দ (Antonym) হলো 'Safe' (নিরাপদ)।" },
+      { id: 80, subject: "English", q: "Choose the correct form of the verb: By the time we reached home the rain ______.", options: { A: "has stopped", B: "had stopped", C: "had been stopped", D: "was stopping" }, ans: "B", exp: "অতীতের দুটি কাজের মধ্যে যেটি আগে ঘটে তা Past Perfect হয়। বাড়ি পৌঁছানোর আগেই বৃষ্টি থেমে গিয়েছিল, তাই 'had stopped' সঠিক।" },
+      { id: 81, subject: "English", q: "Complete the idiom: She could not make up her ______ about what to buy.", options: { A: "decision", B: "logic", C: "mind", D: "heart" }, ans: "C", exp: "'Make up one's mind' একটি idiom, যার অর্থ 'সিদ্ধান্ত নেওয়া বা মনস্থির করা'।" },
+      { id: 82, subject: "English", q: "Choose the correct spelling from the options below:", options: { A: "Ambitious", B: "Ambitous", C: "Ambicious", D: "Ambiteous" }, ans: "A", exp: "সঠিক বানানটি হলো 'Ambitious' (am-bi-tious), যার অর্থ উচ্চাকাঙ্ক্ষী।" },
+      { id: 83, subject: "English", q: "Replace the missing word: A list of ______ candidates for the admission test has been put up on the notice-board.", options: { A: "illegible", B: "honourable", C: "eligible", D: "ideal" }, ans: "C", exp: "'Eligible' শব্দের অর্থ 'যোগ্য'। পরীক্ষার জন্য যোগ্য প্রার্থীদের তালিকা বোঝাতে 'eligible' সঠিক। ('Illegible' অর্থ অস্পষ্ট/পড়া যায় না এমন)।" },
+      { id: 84, subject: "English", q: "Find from below, the word that means 'a boy who frightens weaker boys'.", options: { A: "Tramp", B: "Bully", C: "Hypocrite", D: "Tresspasser" }, ans: "B", exp: "দুর্বলদের ভয় দেখায় বা অত্যাচার করে এমন ব্যক্তিকে 'Bully' বলে। Tramp মানে ভবঘুরে, Hypocrite মানে ভণ্ড।" },
+      { id: 85, subject: "English", q: "Choose the correct spelling from the options below:", options: { A: "Satellite", B: "Satalite", C: "Satallite", D: "Satelite" }, ans: "A", exp: "সঠিক বানানটি হলো 'Satellite' (Sa-tel-lite), এতে দুটি 'l' এবং শেষে 'ite' থাকে।" },
+      { id: 86, subject: "English", q: "Find out the right word to complete the following sentence: The government punished him because of his ______ activities.", options: { A: "illegal", B: "antisocial", C: "charitable", D: "shameful" }, ans: "A", exp: "সরকার আইনবিরোধী বা বেআইনি ('illegal') কার্যকলাপের জন্য শাস্তি দেয়।" },
+      { id: 87, subject: "English", q: "Change from Passive to Active voice: Many things may be accomplished by a little effort.", options: { A: "They may accomplish many things by little effort.", B: "They can accomplish many things by little effort.", C: "One may accomplish by little effort many things.", D: "One may accomplish many things by a little effort." }, ans: "D", exp: "Passive বাক্যে কর্তা (doer) উল্লেখ না থাকলে Active voice-এ 'One' ব্যবহার করা হয় এবং 'may be accomplished' হয়ে যায় 'may accomplish'।" },
+      { id: 88, subject: "English", q: "Fill in the blank with an appropriate preposition: The deer is afraid ______ the tiger.", options: { A: "from", B: "by", C: "for", D: "of" }, ans: "D", exp: "'Afraid' শব্দের পর সর্বদা 'of' preposition বসে ('afraid of' = কোনো কিছুকে ভয় পাওয়া)।" },
+      { id: 89, subject: "English", q: "Change the following statement into an interrogative sentence: She had time to finish all the questions.", options: { A: "Do you think that she did have time to finish all the questions?", B: "Had she no time to finish all the questions?", C: "Did she manage to finish all the questions?", D: "Had she time to finish all the questions?" }, ans: "D", exp: "এখানে 'had' মূল ক্রিয়া হিসেবে ব্যবহৃত হয়েছে; তাই প্রথাগত নিয়মে 'had'-কে subject 'she'-এর আগে বসিয়ে প্রশ্নবোধক বাক্য গঠন করা হয়: 'Had she time to finish all the questions?'" },
+      { id: 90, subject: "English", q: "Find the word which has the same meaning as 'Cautious'.", options: { A: "Peaceful", B: "Wise", C: "Careful", D: "Courageous" }, ans: "C", exp: "'Cautious' শব্দের অর্থ সতর্ক; এর সমার্থক শব্দ (Synonym) হলো 'Careful'।" },
+      { id: 91, subject: "English", q: "Find from below the word that means 'esteem'.", options: { A: "Respect", B: "Enmity", C: "Elegance", D: "Famous" }, ans: "A", exp: "'Esteem' শব্দের অর্থ শ্রদ্ধা বা সম্মান, যার সমার্থক শব্দ হলো 'Respect'।" },
+      { id: 92, subject: "English", q: "Fill in the blank: Early to bed and early to rise ______ a man healthy, wealthy and wise.", options: { A: "make", B: "made", C: "have made", D: "makes" }, ans: "D", exp: "এটি একটি প্রবাদ (proverb) এবং 'early to bed and early to rise' একটি একক ধারণা বোঝায়, তাই singular verb 'makes' বসবে।" },
+      { id: 93, subject: "English", q: "Choose the most appropriate word: An action which is most difficult and almost impossible to explain is ______.", options: { A: "unavoidable", B: "inexplicable", C: "indescribable", D: "incoherent" }, ans: "B", exp: "যা ব্যাখ্যা করা অসম্ভব তাকে 'Inexplicable' বলে। ('Indescribable' অর্থ যা বর্ণনা করা যায় না)।" },
+      { id: 94, subject: "English", q: "Fill in the blank with an appropriate preposition: The Emperor Akbar ruled ______ a vast kingdom.", options: { A: "with", B: "over", C: "on", D: "by" }, ans: "B", exp: "কোনো রাজ্য বা জনগণের ওপর শাসন করা অর্থে 'rule' ক্রিয়ার পর 'over' বসে ('ruled over a vast kingdom')।" },
+      { id: 95, subject: "English", q: "Choose the most appropriate word: Ratna's mother is ______, she can't even sign her name.", options: { A: "literate", B: "strange", C: "illiterate", D: "deaf" }, ans: "C", exp: "যিনি নিজের নাম পর্যন্ত সই করতে পারেন না (পড়তে বা লিখতে জানেন না), তাঁকে 'Illiterate' (নিরক্ষর) বলা হয়।" },
+      { id: 96, subject: "English", q: "Choose the appropriate word to fill in the blank: The man seems ______ because he frequently laughs loudly for no reason.", options: { A: "happy", B: "cheerful", C: "abnormal", D: "admirable" }, ans: "C", exp: "বিনা কারণে বারবার জোরে হাসা অস্বাভাবিক আচরণের লক্ষণ, তাই 'abnormal' শব্দটি উপযুক্ত।" },
+      { id: 97, subject: "English", q: "Fill in the blank with an appropriate preposition: Ratan entered the room and looked ______ the painting on the wall.", options: { A: "at", B: "down", C: "up", D: "in" }, ans: "A", exp: "কোনো কিছুর দিকে তাকানো বোঝাতে 'look at' ব্যবহৃত হয়: 'looked at the painting on the wall'।" },
+      { id: 98, subject: "English", q: "Find out the right word to complete the following sentence: We buy meat from a ______.", options: { A: "Green grocer", B: "Butcher", C: "Broker", D: "Baker" }, ans: "B", exp: "যিনি মাংস বিক্রি করেন তাঁকে 'Butcher' (কসাই) বলে। Greengrocer ফল ও সবজি বিক্রি করেন।" },
+      { id: 99, subject: "English", q: "Choose the most appropriate word: Amit's story about ghosts and witches is not ______.", options: { A: "believable", B: "strange", C: "wild", D: "relevant" }, ans: "A", exp: "ভূত ও ডাইনির গল্প সাধারণত বিশ্বাসযোগ্য নয়, তাই 'not believable' সঠিক।" },
+      { id: 100, subject: "English", q: "Find out the appropriate word or words that befits the underlined part: When buying a gift one should keep in mind the person's likes and dislikes.", options: { A: "Invent", B: "Ignore", C: "Think about", D: "Admire" }, ans: "C", exp: "'Keep in mind' phrasal verb-টির অর্থ 'মনে রাখা বা বিবেচনা করা', যার সবচেয়ে কাছের অর্থ হলো 'Think about'।" }
+    ];
+
+    // Live window (IST = UTC+05:30)
+    const OPEN_AT = Date.parse('2026-12-15T22:00:00+05:30');
+    const CLOSE_AT = Date.parse('2026-12-15T23:30:00+05:30');
+    function examPhase(t) {
+      t = (t == null) ? Date.now() : t;
+      return t < OPEN_AT ? 'upcoming' : (t < CLOSE_AT ? 'live' : 'closed');
+    }
+
+    const state = {
+      started: false,
+      submitted: false,
+      name: '',
+      view: 'welcome',
+      usedSec: 0,
+      currentIndex: 0,
+      answers: {}, // { [qId]: 'A'|'B'|'C'|'D' }
+      filter: 'all',
+      totalSeconds: 90 * 60,
+      endTime: null,
+      timerInterval: null,
+      warn15Shown: false,
+      warn5Shown: false,
+      certId: null,
+      examDateStr: null,
+      finalStats: null
+    };
+
+    // DOM Elements
+    const welcomeScreen = document.getElementById('welcomeScreen');
+    const examScreen = document.getElementById('examScreen');
+    const resultScreen = document.getElementById('resultScreen');
+    const startBtn = document.getElementById('startBtn');
+    const timerBox = document.getElementById('timerBox');
+    const timerDisplay = document.getElementById('timerDisplay');
+    const timerAlertBanner = document.getElementById('timerAlertBanner');
+    const topQCounter = document.getElementById('topQCounter');
+    const topSubjectPill = document.getElementById('topSubjectPill');
+    const qNumBadge = document.getElementById('qNumBadge');
+    const qText = document.getElementById('qText');
+    const optionsList = document.getElementById('optionsList');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const submitBtn = document.getElementById('submitBtn');
+    const paletteToggleBtn = document.getElementById('paletteToggleBtn');
+    const paletteToggleIcon = document.getElementById('paletteToggleIcon');
+    const paletteBody = document.getElementById('paletteBody');
+    const paletteGrid = document.getElementById('paletteGrid');
+    const progressText = document.getElementById('progressText');
+    const progressFill = document.getElementById('progressFill');
+    const ansCount = document.getElementById('ansCount');
+    const unansCount = document.getElementById('unansCount');
+    const submitModal = document.getElementById('submitModal');
+    const submitModalMsg = document.getElementById('submitModalMsg');
+    const cancelSubmitBtn = document.getElementById('cancelSubmitBtn');
+    const confirmSubmitBtn = document.getElementById('confirmSubmitBtn');
+    const nameInput = document.getElementById('nameInput');
+    const nameErr = document.getElementById('nameErr');
+    const responseScreen = document.getElementById('responseScreen');
+    const respListView = document.getElementById('respListView');
+    const respDetailView = document.getElementById('respDetailView');
+    const respList = document.getElementById('respList');
+    const rdBadge = document.getElementById('rdBadge');
+    const rdStatus = document.getElementById('rdStatus');
+    const rdQ = document.getElementById('rdQ');
+    const rdOpts = document.getElementById('rdOpts');
+    const rdExp = document.getElementById('rdExp');
+    const rdPrev = document.getElementById('rdPrev');
+    const rdNext = document.getElementById('rdNext');
+
+    const SAVE_KEY = 'ds_state_' + document.title;
+    function saveState() {
+      try { localStorage.setItem(SAVE_KEY, JSON.stringify({ name: state.name, answers: state.answers, currentIndex: state.currentIndex, endTime: state.endTime, submitted: state.submitted, certId: state.certId, examDateStr: state.examDateStr, usedSec: state.usedSec, totalSeconds: state.totalSeconds })); } catch (e) {}
+    }
+    function clearSaved() { try { localStorage.removeItem(SAVE_KEY); } catch (e) {} }
+    function show(v) {
+      state.view = v;
+      [['welcome', welcomeScreen], ['exam', examScreen], ['result', resultScreen], ['resp', responseScreen]].forEach(([n, el]) => el.classList.toggle('hidden', n !== v));
+      window.scrollTo(0, 0);
+    }
+    function guardHistory() { try { history.pushState({ g: 1 }, '', location.href); } catch (e) {} }
+    function toast(m) {
+      const t = document.getElementById('toast');
+      t.textContent = m; t.classList.add('show');
+      clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    function startExamination() {
+      if (state.started) return;
+      const ph = examPhase();
+      if (ph !== 'live') {
+        toast(ph === 'upcoming' ? 'মক টেস্ট এখনও শুরু হয়নি। রাত 10:00 টায় শুরু হবে।' : 'এই মক টেস্টের সময় শেষ হয়ে গেছে।');
+        return;
+      }
+      const n = nameInput.value.trim();
+      if (!/^[A-Za-z][A-Za-z .'-]*$/.test(n)) {
+        nameErr.textContent = 'Please enter your name in English letters only.';
+        nameInput.focus();
+        return;
+      }
+      state.name = n;
+      // Everyone's test ends at CLOSE_AT at the latest
+      state.totalSeconds = Math.max(1, Math.min(90 * 60, Math.floor((CLOSE_AT - Date.now()) / 1000)));
+      state.started = true;
+      guardHistory();
+      show('exam');
+      startTimer();
+      renderQuestion();
+      renderPalette();
+      saveState();
+    }
+
+    function startTimer() {
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+      }
+      state.endTime = state.endTime || (Date.now() + state.totalSeconds * 1000);
+      updateTimerTick();
+      state.timerInterval = setInterval(updateTimerTick, 500);
+    }
+
+    function updateTimerTick() {
+      if (state.submitted || !state.endTime) return;
+      const remaining = Math.max(0, Math.ceil((state.endTime - Date.now()) / 1000));
+      const mins = Math.floor(remaining / 60);
+      const secs = remaining % 60;
+      timerDisplay.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+
+      if (remaining <= 300 && remaining > 0) {
+        timerBox.classList.remove('warn-15');
+        timerBox.classList.add('warn-5');
+        if (!state.warn5Shown) {
+          state.warn5Shown = true;
+          timerAlertBanner.className = 'timer-alert-banner critical';
+          timerAlertBanner.textContent = '🚨 সতর্কতা: মাত্র ৫ মিনিট বা তার কম সময় বাকি আছে! দ্রুত উত্তর যাচাই করে নিন।';
+        }
+      } else if (remaining <= 900 && remaining > 300) {
+        timerBox.classList.add('warn-15');
+        if (!state.warn15Shown) {
+          state.warn15Shown = true;
+          timerAlertBanner.className = 'timer-alert-banner warn';
+          timerAlertBanner.textContent = '⚠️ মনোযোগ: পরীক্ষার আর ১৫ মিনিট বাকি আছে।';
+        }
+      }
+
+      if (remaining <= 0) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+        finalizeSubmission(true);
+      }
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (state.started && !state.submitted) {
+        updateTimerTick();
+      }
+    });
+
+    function renderQuestion() {
+      const qObj = QUESTIONS[state.currentIndex];
+      const ch = state.answers[qObj.id];
+      topQCounter.textContent = `প্রশ্ন ${state.currentIndex + 1} / ${QUESTIONS.length}`;
+      topSubjectPill.textContent = qObj.subject;
+      qNumBadge.textContent = `প্রশ্ন নং ${qObj.id}`;
+      qText.textContent = `${qObj.id}. ${qObj.q}`;
+      optionsList.innerHTML = '';
+      ['A', 'B', 'C', 'D'].forEach((key) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-btn' + (ch === key ? ' opt-sel' : '');
+        btn.innerHTML = `<span class="option-key">${key}</span><span>${escapeHtml(qObj.options[key])}</span>`;
+        btn.addEventListener('click', () => handleAnswerSelect(qObj.id, key));
+        optionsList.appendChild(btn);
+      });
+      prevBtn.disabled = state.currentIndex === 0;
+      nextBtn.disabled = state.currentIndex === QUESTIONS.length - 1;
+      updatePaletteHighlights();
+      saveState();
+    }
+
+    function handleAnswerSelect(qId, key) {
+      if (state.submitted) return;
+      if (state.answers[qId] === key) delete state.answers[qId];
+      else state.answers[qId] = key;
+      renderQuestion();
+      renderPalette();
+    }
+
+    function renderPalette() {
+      const answeredTotal = Object.keys(state.answers).length;
+      const remainingTotal = QUESTIONS.length - answeredTotal;
+      ansCount.textContent = answeredTotal;
+      unansCount.textContent = remainingTotal;
+      progressText.textContent = `${answeredTotal} / ${QUESTIONS.length}`;
+      progressFill.style.width = `${(answeredTotal / QUESTIONS.length) * 100}%`;
+
+      paletteGrid.innerHTML = '';
+      QUESTIONS.forEach((qObj, idx) => {
+        if (state.filter !== 'all' && qObj.subject !== state.filter) return;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'q-dot';
+        btn.textContent = qObj.id;
+
+        if (state.answers[qObj.id]) btn.classList.add('sel');
+        if (idx === state.currentIndex) {
+          btn.classList.add('current');
+        }
+
+        btn.addEventListener('click', () => {
+          state.currentIndex = idx;
+          renderQuestion();
+        });
+        paletteGrid.appendChild(btn);
+      });
+    }
+
+    function updatePaletteHighlights() {
+      const dots = paletteGrid.querySelectorAll('.q-dot');
+      const currentId = QUESTIONS[state.currentIndex].id;
+      dots.forEach((d) => {
+        d.classList.toggle('current', Number(d.textContent) === currentId);
+      });
+    }
+
+    function calculateScore() {
+      let correct = 0;
+      let incorrect = 0;
+      let unanswered = 0;
+
+      QUESTIONS.forEach((qObj) => {
+        const choice = state.answers[qObj.id];
+        if (!choice) {
+          unanswered++;
+        } else if (choice === qObj.ans) {
+          correct++;
+        } else {
+          incorrect++;
+        }
+      });
+
+      const positiveMarks = correct * 1;
+      const negativeMarks = incorrect * 0.25;
+      const finalScore = Math.min(QUESTIONS.length, positiveMarks - negativeMarks);
+      const percentage = (finalScore / QUESTIONS.length) * 100;
+
+      return {
+        totalQuestions: QUESTIONS.length,
+        totalMarks: QUESTIONS.length,
+        attempted: correct + incorrect,
+        unanswered,
+        correct,
+        incorrect,
+        positiveMarks,
+        negativeMarks,
+        finalScore,
+        percentage
+      };
+    }
+
+    function openSubmitModal() {
+      if (state.submitted) return;
+      const answeredCount = Object.keys(state.answers).length;
+      const unanswered = QUESTIONS.length - answeredCount;
+      if (unanswered > 0) {
+        submitModalMsg.textContent = `আপনার এখনও ${unanswered}টি প্রশ্নের উত্তর বাকি আছে। আপনি কি নিশ্চিতভাবে পরীক্ষাটি জমা দিতে চান?`;
+      } else {
+        submitModalMsg.textContent = 'আপনি সমস্ত ১০০টি প্রশ্নের উত্তর দিয়েছেন। পরীক্ষাটি চূড়ান্তভাবে জমা দেবেন?';
+      }
+      submitModal.classList.add('open');
+    }
+
+    function finalizeSubmission(isAuto = false) {
+      if (state.submitted) return;
+      state.submitted = true;
+      submitModal.classList.remove('open');
+
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+
+      state.usedSec = Math.min(state.totalSeconds, Math.max(0, Math.round((Date.now() - (state.endTime - state.totalSeconds * 1000)) / 1000)));
+      state.finalStats = calculateScore();
+      state.examDateStr = formatExamDate(new Date());
+      state.certId = generateCertificateId();
+
+      show('result');
+      renderPerformanceDashboard(state.finalStats);
+      renderCoach();
+      saveState();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function formatExamDate(d) {
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      return `${String(d.getDate()).padStart(2, '0')} ${months[d.getMonth()]} ${d.getFullYear()}`;
+    }
+
+    function generateCertificateId() {
+      const rand = Math.floor(100000 + Math.random() * 900000);
+      const d = new Date();
+      const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+      return `CC16-${ymd}-${rand}`;
+    }
+
+    function renderPerformanceDashboard(st) {
+      document.getElementById('yTotalQ').textContent = st.totalQuestions;
+      document.getElementById('yFinalScore').textContent = st.finalScore.toFixed(2);
+      document.getElementById('yPct').textContent = `${st.percentage.toFixed(2)}%`;
+      document.getElementById('yAttempted').textContent = st.attempted;
+      document.getElementById('yUnans').textContent = st.unanswered;
+
+      document.getElementById('dTotalQ').textContent = st.totalQuestions;
+      document.getElementById('dTotalM').textContent = st.totalMarks;
+      document.getElementById('dAttempted').textContent = st.attempted;
+      document.getElementById('dUnans').textContent = st.unanswered;
+      document.getElementById('dCorrect').textContent = st.correct;
+      document.getElementById('dIncorrect').textContent = st.incorrect;
+      document.getElementById('dPos').textContent = `+${st.positiveMarks.toFixed(2)}`;
+      document.getElementById('dNeg').textContent = `-${st.negativeMarks.toFixed(2)}`;
+      document.getElementById('dFinal').textContent = st.finalScore.toFixed(2);
+      document.getElementById('dPct').textContent = `${st.percentage.toFixed(2)}%`;
+
+      // SVG Donut Chart
+      const circumference = 2 * Math.PI * 62;
+      const correctLen = (st.correct / st.totalQuestions) * circumference;
+      const wrongLen = (st.incorrect / st.totalQuestions) * circumference;
+
+      const cArc = document.getElementById('svgCorrectArc');
+      const wArc = document.getElementById('svgWrongArc');
+      cArc.setAttribute('stroke-dasharray', `${correctLen} ${circumference}`);
+      wArc.setAttribute('stroke-dasharray', `${wrongLen} ${circumference}`);
+      wArc.setAttribute('stroke-dashoffset', `-${correctLen}`);
+      document.getElementById('svgCenterScore').textContent = st.finalScore.toFixed(2);
+
+      // Motivational Message
+      const mot = document.getElementById('motivationBox');
+      if (st.percentage >= 75) {
+        mot.textContent = '🌟 অসাধারণ প্রস্তুতি! আপনার নির্ভুলতা ও গতি চমৎকার। নিয়মিত অনুশীলন চালিয়ে যান।';
+      } else if (st.percentage >= 50) {
+        mot.textContent = '👍 ভালো প্রচেষ্টা! ভুল উত্তরগুলো ভালো করে বিশ্লেষণ করুন, এতে আপনার নম্বর আরও দ্রুত বাড়বে।';
+      } else {
+        mot.textContent = '💪 হতাশ হবেন না! প্রতিটি মক টেস্ট শেখার সুযোগ। ভুল ও বাকি থাকা প্রশ্নগুলোর ব্যাখ্যা পড়ে আবার অনুশীলন করুন।';
+      }
+    }
+
+    // Personal performance message
+    function renderCoach() {
+      const st = state.finalStats;
+      const rows = ['General Studies', 'Arithmetic', 'English'].map((s) => {
+        const qs = QUESTIONS.filter((q) => q.subject === s);
+        let c = 0, w = 0;
+        qs.forEach((q) => { const a = state.answers[q.id]; if (a) { a === q.ans ? c++ : w++; } });
+        const att = c + w;
+        return { s, total: qs.length, c, w, skip: qs.length - att, acc: att ? Math.round(c / att * 100) : null };
+      });
+      const acc = st.attempted ? Math.round(st.correct / st.attempted * 100) : 0;
+      const lvl = st.percentage >= 75 ? 'অসাধারণ 🌟' : st.percentage >= 50 ? 'ভালো 👍' : st.percentage >= 35 ? 'মোটামুটি 🙂' : 'আরও অনুশীলন দরকার 💪';
+      const ranked = rows.filter((r) => r.acc !== null).sort((a, b) => a.acc - b.acc);
+      const mm = Math.floor(state.usedSec / 60), ss = state.usedSec % 60;
+      const tips = [];
+      if (ranked.length > 1) tips.push(`<b>${ranked[0].s}</b>-এ তোমার accuracy সবচেয়ে কম (${ranked[0].acc}%)। এই অংশের ভুল প্রশ্নগুলোর ব্যাখ্যা আগে পড়ো।`);
+      if (st.incorrect > 0) tips.push(`ভুল উত্তরের জন্য ${st.negativeMarks.toFixed(2)} নম্বর কাটা গেছে। অন্তত ২টি অপশন বাদ দিতে না পারলে আন্দাজে দাগিও না।`);
+      if (st.unanswered >= 10) tips.push(`${st.unanswered}টি প্রশ্ন বাকি ছিল। সহজ প্রশ্ন আগে সেরে কঠিনগুলো পরে ধরো; প্রতি প্রশ্নে গড়ে প্রায় ৫৪ সেকেন্ড সময় রাখো।`);
+      if (acc >= 85 && st.unanswered >= 5) tips.push('তোমার accuracy দারুণ! আরও কিছু প্রশ্ন attempt করলে স্কোর আরও বাড়বে।');
+      if (st.unanswered === 0 && state.usedSec < state.totalSeconds * 0.6 && acc < 75) tips.push('তাড়াতাড়ি শেষ করেছ। হাতে সময় থাকলে উত্তরগুলো আরেকবার যাচাই করো।');
+      tips.push('নিচের <b>Your Response</b>-এ গিয়ে প্রতিটি ভুল প্রশ্নের ব্যাখ্যা পড়ে নাও, তাহলে একই ভুল আর হবে না।');
+      document.getElementById('coachCard').innerHTML = `
+        <div class="section-title">💌 Dear ${escapeHtml(state.name)},</div>
+        <p>তুমি ${st.totalQuestions}টির মধ্যে ${st.attempted}টি প্রশ্নের উত্তর দিয়েছ, তার মধ্যে ${st.correct}টি সঠিক। তোমার স্কোর <b>${st.finalScore.toFixed(2)} / ${st.totalMarks}</b> (${st.percentage.toFixed(2)}%)। সামগ্রিক performance: <b>${lvl}</b></p>
+        <p>🎯 Accuracy (attempt করা প্রশ্নের মধ্যে সঠিক): <b>${acc}%</b> &nbsp;|&nbsp; ⏱️ সময় লেগেছে: <b>${mm} মিনিট ${ss} সেকেন্ড</b></p>
+        <table><tr><th>Subject</th><th>সঠিক</th><th>ভুল</th><th>বাকি</th><th>Accuracy</th></tr>
+        ${rows.map((r) => `<tr><td>${r.s} (${r.total})</td><td>${r.c}</td><td>${r.w}</td><td>${r.skip}</td><td>${r.acc === null ? '-' : r.acc + '%'}</td></tr>`).join('')}</table>
+        <div style="font-weight:800;color:#0f2557">📈 কীভাবে আরও ভালো করা যাবে:</div>
+        <ul>${tips.map((t) => `<li>${t}</li>`).join('')}</ul>
+        <p style="margin-top:8px;font-weight:700">চালিয়ে যাও ${escapeHtml(state.name)}, পরের মক টেস্টে আরও ভালো করবে! 💪</p>`;
+    }
+
+    // Your Response: list + detail
+    let rdIdx = 0;
+    function renderRespList() {
+      respList.innerHTML = QUESTIONS.map((q, i) => {
+        const ch = state.answers[q.id];
+        const cls = !ch ? 'rr-skip' : (ch === q.ans ? 'rr-ok' : 'rr-bad');
+        const tag = !ch ? '— বাকি' : (ch === q.ans ? '✔ সঠিক' : '✖ ভুল');
+        return `<button type="button" class="resp-row ${cls}" data-i="${i}"><span class="rr-n">${q.id}</span><span class="rr-q">${escapeHtml(q.q)}</span><span class="rr-s">${tag}</span></button>`;
+      }).join('');
+    }
+    function showRespList() {
+      renderRespList();
+      respListView.classList.remove('hidden');
+      respDetailView.classList.add('hidden');
+      window.scrollTo(0, 0);
+    }
+    function openResp(i) {
+      rdIdx = i;
+      const q = QUESTIONS[i], ch = state.answers[q.id];
+      rdBadge.textContent = `প্রশ্ন নং ${q.id}`;
+      rdStatus.textContent = !ch ? 'উত্তর দেওয়া হয়নি' : (ch === q.ans ? '✔ সঠিক (+1)' : '✖ ভুল (-0.25)');
+      rdQ.textContent = `${q.id}. ${q.q}`;
+      rdOpts.innerHTML = ['A', 'B', 'C', 'D'].map((k) => {
+        let c = 'option-btn resp-opt', t = '';
+        if (k === q.ans) { c += ' opt-correct'; t = ch === k ? '✔ তোমার উত্তর (সঠিক)' : '✔ সঠিক উত্তর'; }
+        else if (k === ch) { c += ' opt-incorrect'; t = '✖ তোমার উত্তর'; }
+        return `<div class="${c}"><span class="option-key">${k}</span><span>${escapeHtml(q.options[k])}</span>${t ? `<em class="opt-tag">${t}</em>` : ''}</div>`;
+      }).join('');
+      rdExp.innerHTML = `<strong>ব্যাখ্যা:</strong> ${escapeHtml(q.exp)}`;
+      rdPrev.disabled = i === 0;
+      rdNext.disabled = i === QUESTIONS.length - 1;
+      respListView.classList.add('hidden');
+      respDetailView.classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Section 12: Today's Score Certificate (A4 Landscape JPG via Canvas)
+    function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight) {
+      const words = text.split(' ');
+      let line = '';
+      let currY = y;
+      for (let i = 0; i < words.length; i++) {
+        const testLine = line + words[i] + ' ';
+        if (ctx.measureText(testLine).width > maxWidth && i > 0) {
+          ctx.fillText(line.trim(), x, currY);
+          line = words[i] + ' ';
+          currY += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      if (line.trim()) {
+        ctx.fillText(line.trim(), x, currY);
+      }
+      return currY;
+    }
+
+    function generateAndDownloadCertificate() {
+      const certMsg = document.getElementById('certMsg');
+      if (!state.submitted || !state.finalStats) {
+        certMsg.className = 'cert-msg err';
+        certMsg.textContent = '⚠️ পরীক্ষা জমা দেওয়ার পরেই সার্টিফিকেট ডাউনলোড করা যাবে।';
+        return;
+      }
+
+      const studentName = state.name;
+
+      try {
+        const st = state.finalStats;
+        const canvas = document.createElement('canvas');
+        // A4 Landscape 150 DPI aspect ratio
+        canvas.width = 1754;
+        canvas.height = 1240;
+        const ctx = canvas.getContext('2d');
+
+        // Clean White Print-Friendly Background
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // Outer Navy Border
+        ctx.strokeStyle = '#0f2557';
+        ctx.lineWidth = 22;
+        ctx.strokeRect(36, 36, canvas.width - 72, canvas.height - 72);
+
+        // Inner Golden-Yellow Decorative Border
+        ctx.strokeStyle = '#eab308';
+        ctx.lineWidth = 8;
+        ctx.strokeRect(64, 64, canvas.width - 128, canvas.height - 128);
+
+        // Subtle Corner Accents
+        ctx.fillStyle = '#0f2557';
+        const cSize = 36;
+        ctx.fillRect(54, 54, cSize, cSize);
+        ctx.fillRect(canvas.width - 54 - cSize, 54, cSize, cSize);
+        ctx.fillRect(54, canvas.height - 54 - cSize, cSize, cSize);
+        ctx.fillRect(canvas.width - 54 - cSize, canvas.height - 54 - cSize, cSize, cSize);
+
+        // Top Navy Banner
+        ctx.fillStyle = '#0f2557';
+        ctx.fillRect(110, 102, canvas.width - 220, 145);
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#fde047';
+        ctx.font = 'bold 54px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('🏆 CLERKSHIP CHAMPION 🏆', canvas.width / 2, 168);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 28px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('For WBPSC Clerkship Exam Part-I  |  Mock Test Series-16', canvas.width / 2, 218);
+
+        // Powered By Pill
+        ctx.fillStyle = '#fef9c3';
+        ctx.fillRect(canvas.width / 2 - 330, 265, 660, 46);
+        ctx.strokeStyle = '#eab308';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(canvas.width / 2 - 330, 265, 660, 46);
+        ctx.fillStyle = '#0f2557';
+        ctx.font = 'bold 24px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('DIGITAL STUDIO', canvas.width / 2, 297);
+
+        // Certificate Title
+        ctx.fillStyle = '#0f2557';
+        ctx.font = 'bold 40px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('CERTIFICATE OF ACHIEVEMENT', canvas.width / 2, 372);
+
+        ctx.fillStyle = '#475569';
+        ctx.font = '600 24px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('This score certificate is proudly presented to', canvas.width / 2, 418);
+
+        // Prominent Student Name
+        ctx.fillStyle = '#0f2557';
+        ctx.font = 'bold 58px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText(studentName, canvas.width / 2, 496);
+
+        ctx.strokeStyle = '#eab308';
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.moveTo(canvas.width / 2 - 360, 518);
+        ctx.lineTo(canvas.width / 2 + 360, 518);
+        ctx.stroke();
+
+        // Congratulatory Message
+        let congrats = 'Keep practicing consistently to achieve your target in WBPSC Clerkship!';
+        if (st.percentage >= 75) {
+          congrats = 'Outstanding performance! Your dedication and accuracy are truly commendable.';
+        } else if (st.percentage >= 50) {
+          congrats = 'Well done! Strong effort — keep refining your speed and accuracy.';
+        }
+        ctx.fillStyle = '#1e293b';
+        ctx.font = 'italic 600 25px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        wrapCanvasText(ctx, congrats, canvas.width / 2, 566, 1280, 34);
+
+        // Highlighted Final Score Box
+        ctx.fillStyle = '#fef9c3';
+        ctx.fillRect(canvas.width / 2 - 340, 610, 680, 120);
+        ctx.strokeStyle = '#0f2557';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(canvas.width / 2 - 340, 610, 680, 120);
+
+        ctx.fillStyle = '#0f2557';
+        ctx.font = 'bold 26px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('FINAL SCORE & PERCENTAGE', canvas.width / 2, 652);
+
+        ctx.fillStyle = '#15803d';
+        ctx.font = 'bold 46px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText(`${st.finalScore.toFixed(2)} / ${st.totalMarks}   (${st.percentage.toFixed(2)}%)`, canvas.width / 2, 708);
+
+        // 5 Summary Stat Boxes
+        const boxes = [
+          { lbl: 'Total Questions', val: String(st.totalQuestions) },
+          { lbl: 'Total Marks', val: String(st.totalMarks) },
+          { lbl: 'Correct Answers', val: String(st.correct) },
+          { lbl: 'Incorrect Answers', val: String(st.incorrect) },
+          { lbl: 'Unanswered', val: String(st.unanswered) }
+        ];
+        const boxW = 270;
+        const gap = 24;
+        const startX = (canvas.width - (boxes.length * boxW + (boxes.length - 1) * gap)) / 2;
+        const boxY = 776;
+        boxes.forEach((b, i) => {
+          const bx = startX + i * (boxW + gap);
+          ctx.fillStyle = '#f8fafc';
+          ctx.fillRect(bx, boxY, boxW, 125);
+          ctx.strokeStyle = '#0f2557';
+          ctx.lineWidth = 2.5;
+          ctx.strokeRect(bx, boxY, boxW, 125);
+
+          ctx.fillStyle = '#475569';
+          ctx.font = 'bold 21px "Noto Sans Bengali", "Segoe UI", sans-serif';
+          ctx.fillText(b.lbl, bx + boxW / 2, boxY + 42);
+
+          ctx.fillStyle = '#0f2557';
+          ctx.font = 'bold 38px "Noto Sans Bengali", "Segoe UI", sans-serif';
+          ctx.fillText(b.val, bx + boxW / 2, boxY + 95);
+        });
+
+        // Footer Details (Date, Monitored By, Certificate ID)
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#0f2557';
+        ctx.font = 'bold 24px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText(`Examination Date: ${state.examDateStr}`, 120, 1030);
+        ctx.fillText(`Certificate ID: ${state.certId}`, 120, 1072);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#0f2557';
+        ctx.font = 'bold 26px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('DIGITAL STUDIO', canvas.width - 120, 1042);
+        ctx.fillStyle = '#475569';
+        ctx.font = '600 20px "Noto Sans Bengali", "Segoe UI", sans-serif';
+        ctx.fillText('এরকম আরো মক টেস্ট পেতে এখনই মেসেজ করুন 8653414799', canvas.width - 120, 1078);
+
+        const dataUrl = canvas.toDataURL('image/jpeg', 0.95);
+        const previewImg = document.getElementById('certPreviewImg');
+        previewImg.src = dataUrl;
+        document.getElementById('certPreviewWrap').style.display = 'block';
+
+        const link = document.createElement('a');
+        link.href = dataUrl;
+        link.download = `Clerkship_Champion_Series16_${state.certId}.jpg`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+
+        certMsg.className = 'cert-msg ok';
+        certMsg.textContent = `✅ সার্টিফিকেট তৈরি হয়েছে! (Certificate ID: ${state.certId})`;
+      } catch (err) {
+        certMsg.className = 'cert-msg err';
+        certMsg.textContent = '⚠️ সার্টিফিকেট তৈরিতে সমস্যা হয়েছে। অনুগ্রহ করে প্রিন্ট অপশন ব্যবহার করুন।';
+      }
+    }
+
+    // Section 14: Full Mock Test PDF Report via clean A4 Print View
+    function downloadFullMockTestPdf() {
+      if (!state.submitted || !state.finalStats) return;
+      const st = state.finalStats;
+      const printRoot = document.getElementById('printReportRoot');
+
+      const questionsHtml = QUESTIONS.map((qObj) => {
+        const ch = state.answers[qObj.id];
+        const status = !ch ? 'Unanswered' : (ch === qObj.ans ? 'Correct' : 'Incorrect');
+        const userAns = ch ? `(${ch}) ${escapeHtml(qObj.options[ch])}` : 'Not Answered';
+        return `
+          <div class="print-q-block">
+            <div><strong>${qObj.id}. [${qObj.subject}]</strong> ${escapeHtml(qObj.q)}</div>
+            <div style="margin:4px 0;">
+              (A) ${escapeHtml(qObj.options.A)} &nbsp;|&nbsp;
+              (B) ${escapeHtml(qObj.options.B)} &nbsp;|&nbsp;
+              (C) ${escapeHtml(qObj.options.C)} &nbsp;|&nbsp;
+              (D) ${escapeHtml(qObj.options.D)}
+            </div>
+            <div><strong>Your Answer:</strong> ${userAns} &nbsp;|&nbsp; <strong>Status:</strong> ${status} &nbsp;|&nbsp; <strong>Correct Answer:</strong> (${qObj.ans}) ${escapeHtml(qObj.options[qObj.ans])}</div>
+            <div><strong>ব্যাখ্যা:</strong> ${escapeHtml(qObj.exp)}</div>
+          </div>
+        `;
+      }).join('');
+
+      printRoot.innerHTML = `
+        <div class="print-header">
+          <h2>CLERKSHIP CHAMPION — Mock Test Series-16</h2>
+          <div>For WBPSC Clerkship Exam Part-I | DIGITAL STUDIO</div>
+          <div>Student: ${escapeHtml(state.name)}</div>
+          <div>Subjects: General Studies (40), Arithmetic (30), English (30) | Exam Date: ${state.examDateStr}</div>
+        </div>
+        <table class="print-summary-table">
+          <tr>
+            <th>Total Questions</th><td>${st.totalQuestions}</td>
+            <th>Total Marks</th><td>${st.totalMarks}</td>
+            <th>Attempted</th><td>${st.attempted}</td>
+          </tr>
+          <tr>
+            <th>Unanswered</th><td>${st.unanswered}</td>
+            <th>Correct</th><td>${st.correct} (+${st.positiveMarks.toFixed(2)})</td>
+            <th>Incorrect</th><td>${st.incorrect} (-${st.negativeMarks.toFixed(2)})</td>
+          </tr>
+          <tr>
+            <th>Final Score</th><td><strong>${st.finalScore.toFixed(2)} / ${st.totalMarks}</strong></td>
+            <th>Percentage</th><td><strong>${st.percentage.toFixed(2)}%</strong></td>
+            <th>Certificate ID</th><td>${state.certId}</td>
+          </tr>
+        </table>
+        <h3>All Questions, Answers & Bengali Explanations</h3>
+        ${questionsHtml}
+        <div class="print-header" style="margin-top:14px"><b>DIGITAL STUDIO</b><div>এরকম আরো মক টেস্ট পেতে এখনই মেসেজ করুন 8653414799</div></div>
+      `;
+
+      window.print();
+    }
+
+    // Event Listeners
+    startBtn.addEventListener('click', startExamination);
+    prevBtn.addEventListener('click', () => {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        renderQuestion();
+      }
+    });
+    nextBtn.addEventListener('click', () => {
+      if (state.currentIndex < QUESTIONS.length - 1) {
+        state.currentIndex++;
+        renderQuestion();
+      }
+    });
+    submitBtn.addEventListener('click', openSubmitModal);
+    cancelSubmitBtn.addEventListener('click', () => submitModal.classList.remove('open'));
+    confirmSubmitBtn.addEventListener('click', () => finalizeSubmission(false));
+
+    paletteToggleBtn.addEventListener('click', () => {
+      const isCollapsed = paletteBody.classList.toggle('collapsed');
+      paletteToggleIcon.textContent = isCollapsed ? '▼' : '▲';
+    });
+
+    document.querySelectorAll('.sub-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.sub-tab').forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        state.filter = tab.getAttribute('data-filter');
+        renderPalette();
+      });
+    });
+
+    document.getElementById('downloadCertBtn').addEventListener('click', generateAndDownloadCertificate);
+    document.getElementById('downloadPdfBtn').addEventListener('click', downloadFullMockTestPdf);
+
+    nameInput.addEventListener('input', () => {
+      const c = nameInput.value.replace(/[^A-Za-z .'-]/g, '');
+      if (c !== nameInput.value) { nameInput.value = c; nameErr.textContent = 'Please type in English only.'; }
+      else nameErr.textContent = '';
+    });
+    nameInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') startExamination(); });
+    document.getElementById('yourRespBtn').addEventListener('click', () => { show('resp'); guardHistory(); showRespList(); });
+    document.getElementById('respBackBtn').addEventListener('click', () => show('result'));
+    respList.addEventListener('click', (e) => { const b = e.target.closest('.resp-row'); if (b) openResp(Number(b.dataset.i)); });
+    rdPrev.addEventListener('click', () => openResp(rdIdx - 1));
+    rdNext.addEventListener('click', () => openResp(rdIdx + 1));
+    document.getElementById('rdListBtn').addEventListener('click', showRespList);
+    document.getElementById('restartBtn').addEventListener('click', () => {
+      if (confirm('নতুন করে শুরু করলে বর্তমান ফলাফল মুছে যাবে। নিশ্চিত?')) { clearSaved(); location.reload(); }
+    });
+
+    // Back button: never lose the quiz
+    window.addEventListener('popstate', () => {
+      if (state.view === 'exam' && !state.submitted) {
+        guardHistory();
+        toast('পরীক্ষা চলাকালীন ব্যাক কাজ করবে না। তোমার উত্তর নিরাপদ আছে।');
+      } else if (state.view === 'resp') {
+        guardHistory();
+        if (respDetailView.classList.contains('hidden')) show('result'); else showRespList();
+      }
+    });
+    window.addEventListener('beforeunload', (e) => {
+      if (state.view === 'exam' && !state.submitted) { e.preventDefault(); e.returnValue = ''; }
+    });
+
+    // Resume after refresh / accidental exit
+    (function restore() {
+      let p = null;
+      try { p = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null'); } catch (e) {}
+      if (!p || !p.name) return;
+      Object.assign(state, { name: p.name, answers: p.answers || {}, currentIndex: p.currentIndex || 0, endTime: p.endTime, started: true, certId: p.certId, examDateStr: p.examDateStr, usedSec: p.usedSec || 0, totalSeconds: p.totalSeconds || state.totalSeconds });
+      guardHistory();
+      if (p.submitted) {
+        state.submitted = true;
+        state.finalStats = calculateScore();
+        show('result');
+        renderPerformanceDashboard(state.finalStats);
+        renderCoach();
+        return;
+      }
+      show('exam');
+      renderQuestion();
+      renderPalette();
+      startTimer();
+    })();
+
+    // ===== Lobby: analog clock (IST) + countdown + start gate =====
+    (function lobbyInit() {
+      const svg = document.getElementById('anaClock');
+      if (!svg) return;
+      const NAVY = '#0f2557';
+      let g = '<defs>'
+        + '<radialGradient id="cfFace" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#e8eefb"/></radialGradient>'
+        + '<linearGradient id="cfBezel" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#09173a"/></linearGradient>'
+        + '</defs>'
+        + '<circle cx="100" cy="100" r="98" fill="url(#cfBezel)"/>'
+        + '<circle cx="100" cy="100" r="93" fill="none" stroke="#facc15" stroke-width="2.5"/>'
+        + '<circle cx="100" cy="100" r="89" fill="url(#cfFace)"/>';
+      for (let i = 0; i < 60; i++) {
+        const major = i % 5 === 0;
+        const a = i * 6 * Math.PI / 180;
+        const r1 = 85, r2 = major ? 74 : 80;
+        g += '<line x1="' + (100 + r1 * Math.sin(a)).toFixed(2) + '" y1="' + (100 - r1 * Math.cos(a)).toFixed(2)
+          + '" x2="' + (100 + r2 * Math.sin(a)).toFixed(2) + '" y2="' + (100 - r2 * Math.cos(a)).toFixed(2)
+          + '" stroke="' + (major ? NAVY : '#94a3b8') + '" stroke-width="' + (major ? 3 : 1) + '" stroke-linecap="round"/>';
+      }
+      for (let n = 1; n <= 12; n++) {
+        const a = n * 30 * Math.PI / 180;
+        g += '<text x="' + (100 + 60 * Math.sin(a)).toFixed(2) + '" y="' + (100 - 60 * Math.cos(a) + 5).toFixed(2)
+          + '" text-anchor="middle" font-size="14" font-weight="800" fill="' + NAVY + '">' + n + '</text>';
+      }
+      g += '<text x="100" y="74" text-anchor="middle" font-size="7.5" font-weight="800" letter-spacing="1.6" fill="' + NAVY + '">DIGITAL STUDIO</text>'
+        + '<text x="100" y="134" text-anchor="middle" font-size="6" font-weight="700" letter-spacing="1" fill="#15803d">CLERKSHIP CHAMPION</text>'
+        + '<g id="hHand"><line x1="100" y1="108" x2="100" y2="56" stroke="' + NAVY + '" stroke-width="5" stroke-linecap="round"/></g>'
+        + '<g id="mHand"><line x1="100" y1="112" x2="100" y2="34" stroke="#1e3a8a" stroke-width="3.5" stroke-linecap="round"/></g>'
+        + '<g id="sHand"><line x1="100" y1="122" x2="100" y2="20" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"/><circle cx="100" cy="116" r="3.4" fill="#dc2626"/></g>'
+        + '<circle cx="100" cy="100" r="6" fill="#facc15" stroke="' + NAVY + '" stroke-width="2"/><circle cx="100" cy="100" r="2" fill="#dc2626"/>';
+      svg.innerHTML = g;
+
+      const hHand = svg.querySelector('#hHand'), mHand = svg.querySelector('#mHand'), sHand = svg.querySelector('#sHand');
+      const clockNow = document.getElementById('clockNow'), clockDate = document.getElementById('clockDate');
+      const lobbyStatus = document.getElementById('lobbyStatus'), lobbyStatusText = document.getElementById('lobbyStatusText');
+      const cdWrap = document.getElementById('cdWrap'), cdLabel = document.getElementById('cdLabel');
+      const cdH = document.getElementById('cdH'), cdM = document.getElementById('cdM'), cdS = document.getElementById('cdS');
+      const DAYS = ['রবিবার', 'সোমবার', 'মঙ্গলবার', 'বুধবার', 'বৃহস্পতিবার', 'শুক্রবার', 'শনিবার'];
+      const MONTHS = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+      const pad = (n) => String(n).padStart(2, '0');
+      const PHASE_UI = {
+        upcoming: { cls: 'upcoming', text: 'মক টেস্ট এখনও শুরু হয়নি', btn: '🔒 রাত 10:00 টায় শুরু হবে', dis: true },
+        live: { cls: 'live', text: 'LIVE: মক টেস্ট চলছে', btn: '🚀 START MOCK TEST', dis: false },
+        closed: { cls: 'closed', text: 'মক টেস্ট বন্ধ হয়ে গেছে', btn: '⛔ মক টেস্টের সময় শেষ', dis: true }
+      };
+      let lastSec = -1, lastPhase = '';
+
+      function updateLobby(t, d) {
+        const h = d.getUTCHours(), m = d.getUTCMinutes(), s = d.getUTCSeconds();
+        clockNow.textContent = pad(h % 12 || 12) + ':' + pad(m) + ':' + pad(s) + ' ' + (h >= 12 ? 'PM' : 'AM');
+        clockDate.textContent = DAYS[d.getUTCDay()] + ', ' + d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()] + ' ' + d.getUTCFullYear();
+
+        const ph = examPhase(t);
+        if (ph !== lastPhase) {
+          lastPhase = ph;
+          const ui = PHASE_UI[ph];
+          lobbyStatus.className = 'lobby-status ' + ui.cls;
+          lobbyStatusText.textContent = ui.text;
+          startBtn.textContent = ui.btn;
+          startBtn.disabled = ui.dis;
+          cdWrap.classList.toggle('hidden', ph === 'closed');
+          cdLabel.textContent = ph === 'upcoming' ? 'শুরু হতে বাকি' : 'বন্ধ হতে বাকি';
+        }
+        if (ph !== 'closed') {
+          const rem = Math.max(0, Math.ceil(((ph === 'upcoming' ? OPEN_AT : CLOSE_AT) - t) / 1000));
+          cdH.textContent = pad(Math.floor(rem / 3600));
+          cdM.textContent = pad(Math.floor(rem % 3600 / 60));
+          cdS.textContent = pad(rem % 60);
+        }
+      }
+
+      function frame() {
+        if (state.view !== 'welcome') return; // stop once the test has started
+        const t = Date.now();
+        const d = new Date(t + 19800000); // shift to IST, read with getUTC*
+        const sec = d.getUTCSeconds() + d.getUTCMilliseconds() / 1000;
+        const min = d.getUTCMinutes() + sec / 60;
+        const hr = (d.getUTCHours() % 12) + min / 60;
+        sHand.setAttribute('transform', 'rotate(' + (sec * 6).toFixed(2) + ' 100 100)');
+        mHand.setAttribute('transform', 'rotate(' + (min * 6).toFixed(2) + ' 100 100)');
+        hHand.setAttribute('transform', 'rotate(' + (hr * 30).toFixed(2) + ' 100 100)');
+        const wholeSec = Math.floor(sec);
+        if (wholeSec !== lastSec) { lastSec = wholeSec; updateLobby(t, d); }
+        requestAnimationFrame(frame);
+      }
+      frame();
+    })();
+  </script>
+</body>
+</html>
